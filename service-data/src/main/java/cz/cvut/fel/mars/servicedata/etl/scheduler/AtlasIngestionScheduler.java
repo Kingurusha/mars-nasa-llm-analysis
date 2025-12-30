@@ -42,7 +42,7 @@ public class AtlasIngestionScheduler {
     }
 
     public void runProfile(String profileName){
-        IngestionState state = ingestionStateService.findByprofileKey(profileName);
+        IngestionState state = ingestionStateService.findByProfileKey(profileName);
         String after = state.getLastProductId();
 
         int pagesProcessed = 0;

@@ -5,10 +5,7 @@ import cz.cvut.fel.mars.servicedata.domain.StoredObject;
 import cz.cvut.fel.mars.servicedata.domain.StoredObjectKind;
 import cz.cvut.fel.mars.servicedata.domain.StoredObjectStatus;
 import cz.cvut.fel.mars.servicedata.repository.StoredObjectRepository;
-import io.minio.BucketExistsArgs;
-import io.minio.MakeBucketArgs;
-import io.minio.MinioClient;
-import io.minio.PutObjectArgs;
+import io.minio.*;
 import jakarta.transaction.Transactional;
 import org.springframework.stereotype.Service;
 
@@ -21,6 +18,39 @@ import java.util.List;
 public class StoredObjectService {
     private final StoredObjectRepository storedObjectRepository;
     private final MinioClient minioClient;
+
+    public record ObjectData(byte[] bytes, String contentType) {}
+
+    public ObjectData getObjectBytes(String bucket, String objectKey) {
+        try {
+            String contentType = "application/octet-stream";
+            try {
+                var stat = minioClient.statObject(
+                        StatObjectArgs.builder()
+                                .bucket(bucket)
+                                .object(objectKey)
+                                .build()
+                );
+                if (stat != null && stat.contentType() != null && !stat.contentType().isBlank()) {
+                    contentType = stat.contentType();
+                }
+            } catch (Exception ignored) {
+            }
+
+            try (var stream = minioClient.getObject(
+                    GetObjectArgs.builder()
+                            .bucket(bucket)
+                            .object(objectKey)
+                            .build()
+            )) {
+                byte[] bytes = stream.readAllBytes();
+                return new ObjectData(bytes, contentType);
+            }
+
+        } catch (Exception e) {
+            throw new IllegalStateException("MinIO getObject failed: bucket=" + bucket + ", key=" + objectKey, e);
+        }
+    }
 
     public StoredObjectService(StoredObjectRepository storedObjectRepository, MinioClient minioClient) {
         this.storedObjectRepository = storedObjectRepository;

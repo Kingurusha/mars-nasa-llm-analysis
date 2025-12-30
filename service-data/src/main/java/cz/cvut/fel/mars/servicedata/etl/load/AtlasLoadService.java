@@ -8,6 +8,7 @@ import cz.cvut.fel.mars.servicedata.etl.transfer.DownloadTask;
 import cz.cvut.fel.mars.servicedata.etl.transfer.TransformedAtlasProduct;
 import cz.cvut.fel.mars.servicedata.service.AtlasProductService;
 import cz.cvut.fel.mars.servicedata.service.StoredObjectService;
+import cz.cvut.fel.mars.servicedata.vector.VectorIndexService;
 import org.springframework.stereotype.Service;
 
 @Service
@@ -18,14 +19,16 @@ public class AtlasLoadService {
     private final ObjectKeyBuilder objectKeyBuilder;
     private final ImageUrlValidator imageUrlValidator;
     private final HttpDownloader httpDownloader;
+    private final VectorIndexService vectorIndexService;
 
-    public AtlasLoadService(AtlasProductService atlasProductService, StoredObjectService storedObjectService, MinioStorageProperties minioStorageProperties, ObjectKeyBuilder objectKeyBuilder, ImageUrlValidator imageUrlValidator, HttpDownloader httpDownloader) {
+    public AtlasLoadService(AtlasProductService atlasProductService, StoredObjectService storedObjectService, MinioStorageProperties minioStorageProperties, ObjectKeyBuilder objectKeyBuilder, ImageUrlValidator imageUrlValidator, HttpDownloader httpDownloader, VectorIndexService vectorIndexService) {
         this.atlasProductService = atlasProductService;
         this.storedObjectService = storedObjectService;
         this.minioStorageProperties = minioStorageProperties;
         this.objectKeyBuilder = objectKeyBuilder;
         this.imageUrlValidator = imageUrlValidator;
         this.httpDownloader = httpDownloader;
+        this.vectorIndexService = vectorIndexService;
     }
 
     public void loadProduct(String profileKey, TransformedAtlasProduct transformedAtlasProduct){
@@ -50,10 +53,32 @@ public class AtlasLoadService {
         }
         try{
             HttpDownloader.downloadedStream ds = httpDownloader.download(url);
-            long len = (ds.contentLength() == null) ? -1 : ds.contentLength();
-            storedObjectService.putObject(bucket, objectKey, ds.stream(), len, ds.contentType());
+
+            byte[] bytes = ds.stream().readAllBytes();
+            System.out.println("BROWSE bytes = " + bytes.length);
+            if (bytes.length == 0) {
+                System.out.println("SKIP embedding: empty bytes for " + atlasProduct.getProductId() + " url=" + url);
+                return;
+            }
+            long len = bytes.length;
+
+            storedObjectService.putObject(bucket, objectKey, new java.io.ByteArrayInputStream(bytes), len, ds.contentType());
 
             storedObjectService.upsert(atlasProduct, kind, bucket, objectKey, url, StoredObjectStatus.STORED);
+            if(kind == StoredObjectKind.BROWSE){
+                try{
+                    vectorIndexService.indexProductImage(
+                            atlasProduct.getProductId(), // или твой геттер
+                            bytes,
+                            objectKey, // filename
+                            bucket,
+                            objectKey,
+                            kind.name()
+                    );
+                } catch (Exception e){
+                    e.printStackTrace(); // TODO
+                }
+            }
         } catch (Exception e){
             storedObjectService.upsert(atlasProduct, kind, bucket, objectKey, url, StoredObjectStatus.FAILED);
         }

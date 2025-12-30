@@ -2,11 +2,13 @@ package cz.cvut.fel.mars.servicedata.service;
 
 import cz.cvut.fel.mars.servicedata.domain.IngestionState;
 import cz.cvut.fel.mars.servicedata.repository.IngestionStateRepository;
+import jakarta.transaction.Transactional;
 import org.springframework.stereotype.Service;
 
 import java.time.Instant;
 
 @Service
+@Transactional
 public class IngestionStateService {
     private final IngestionStateRepository ingestionStateRepository;
 
@@ -14,7 +16,7 @@ public class IngestionStateService {
         this.ingestionStateRepository = ingestionStateRepository;
     }
 
-    public IngestionState findByprofileKey(String profileKey){
+    public IngestionState findByProfileKey(String profileKey){
         return ingestionStateRepository.findByProfileKey(profileKey).orElseGet(()->{
             IngestionState ingestionState = new IngestionState();
             ingestionState.setProfileKey(profileKey);
