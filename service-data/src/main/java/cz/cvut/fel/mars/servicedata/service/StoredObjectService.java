@@ -101,6 +101,7 @@ public class StoredObjectService {
         return storedObjectRepository.save(storedObject);
     }
 
+
     public StoredObject findById(Long id) {
         return storedObjectRepository.findById(id).orElse(null);
     }

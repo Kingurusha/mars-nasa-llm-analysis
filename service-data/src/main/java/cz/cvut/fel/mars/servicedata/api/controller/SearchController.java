@@ -5,10 +5,7 @@ import cz.cvut.fel.mars.servicedata.vector.ImageSearchService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 import java.util.Map;
 
@@ -40,6 +37,22 @@ public class SearchController {
         String objectKey = (String) payload.get("objectKey");
 
         StoredObjectService.ObjectData obj = storedObjectService.getObjectBytes(bucket, objectKey);
+
+        return ResponseEntity.ok()
+                .contentType(MediaType.parseMediaType(obj.contentType()))
+                .body(obj.bytes());
+    }
+
+    @GetMapping("/object")
+    public ResponseEntity<byte[]> getObject(
+            @RequestParam("bucket") String bucket,
+            @RequestParam("key") String key
+    ) {
+        if (bucket == null || bucket.isBlank() || key == null || key.isBlank()) {
+            return ResponseEntity.badRequest().build();
+        }
+
+        StoredObjectService.ObjectData obj = storedObjectService.getObjectBytes(bucket, key);
 
         return ResponseEntity.ok()
                 .contentType(MediaType.parseMediaType(obj.contentType()))
