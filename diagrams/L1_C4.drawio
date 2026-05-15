@@ -1,0 +1,81 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0" version="29.2.9">
+  <diagram name="Page-1" id="ONd3SWU1iOK9Wz-wCF8y">
+    <mxGraphModel dx="1273" dy="564" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="99O91YVQQKgxUvzZN65--1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="460" width="740" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="User&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="90" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Admin" vertex="1">
+          <mxGeometry height="60" width="30" x="430" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--9" parent="1" style="html=1;whiteSpace=wrap;" value="Mars Data Explorer&lt;div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Software System&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="130" x="220" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--11" parent="1" style="html=1;whiteSpace=wrap;" value="NASA PDS / Imaging Atlas&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;External System&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" x="580" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--12" parent="1" style="html=1;whiteSpace=wrap;" value="LLM / AI Provider API&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;External Cloud Service&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="140" x="440" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--13" edge="1" parent="1" source="99O91YVQQKgxUvzZN65--2" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=0.165;entryY=-0.02;entryDx=0;entryDy=0;entryPerimeter=0;" target="99O91YVQQKgxUvzZN65--9" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="150" />
+            </Array>
+            <mxPoint x="330" y="260" as="sourcePoint" />
+            <mxPoint x="240" y="278" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--14" connectable="0" parent="99O91YVQQKgxUvzZN65--13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="zadá dotaz" vertex="1">
+          <mxGeometry relative="1" x="-0.1793" as="geometry">
+            <mxPoint x="-40" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--19" edge="1" parent="1" source="99O91YVQQKgxUvzZN65--3" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="99O91YVQQKgxUvzZN65--9" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="150" />
+            </Array>
+            <mxPoint x="350" y="330" as="sourcePoint" />
+            <mxPoint x="510" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--22" connectable="0" parent="99O91YVQQKgxUvzZN65--19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="správce systému" vertex="1">
+          <mxGeometry relative="1" x="-0.5067" y="1" as="geometry">
+            <mxPoint y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--23" edge="1" parent="1" source="99O91YVQQKgxUvzZN65--9" style="endArrow=block;startArrow=block;endFill=1;startFill=1;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="99O91YVQQKgxUvzZN65--11" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="350" y="330" as="sourcePoint" />
+            <mxPoint x="510" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--24" connectable="0" parent="99O91YVQQKgxUvzZN65--23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="dotaz / produkty + metadata" vertex="1">
+          <mxGeometry relative="1" x="-0.0452" y="-4" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--25" edge="1" parent="1" source="99O91YVQQKgxUvzZN65--9" style="endArrow=block;startArrow=block;endFill=1;startFill=1;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="99O91YVQQKgxUvzZN65--12" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="285" y="440" />
+            </Array>
+            <mxPoint x="350" y="330" as="sourcePoint" />
+            <mxPoint x="510" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="99O91YVQQKgxUvzZN65--26" connectable="0" parent="99O91YVQQKgxUvzZN65--25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="snímek + kontext / interpretace" vertex="1">
+          <mxGeometry relative="1" x="0.1357" y="-1" as="geometry">
+            <mxPoint x="20" y="9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
