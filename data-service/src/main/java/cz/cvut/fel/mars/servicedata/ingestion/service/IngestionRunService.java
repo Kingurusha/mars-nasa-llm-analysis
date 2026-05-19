@@ -4,6 +4,8 @@ import cz.cvut.fel.mars.servicedata.ingestion.etl.runner.AtlasIngestionRunner;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.core.task.TaskExecutor;
 import org.springframework.stereotype.Service;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import java.util.concurrent.atomic.AtomicBoolean;
 
@@ -12,6 +14,7 @@ public class IngestionRunService {
 
     private final AtlasIngestionRunner atlasIngestionRunner;
     private final TaskExecutor ingestionTaskExecutor;
+    private static final Logger log = LoggerFactory.getLogger(IngestionRunService.class);
 
     private final AtomicBoolean running = new AtomicBoolean(false);
     private volatile String currentRunDescription;
@@ -61,8 +64,7 @@ public class IngestionRunService {
             try {
                 runTask.run();
             } catch (Exception e) {
-                System.out.println("FAILED ingestion run: " + description);
-                e.printStackTrace();
+                log.error("Failed ingestion run: {}", description, e);
             } finally {
                 currentRunDescription = null;
                 running.set(false);

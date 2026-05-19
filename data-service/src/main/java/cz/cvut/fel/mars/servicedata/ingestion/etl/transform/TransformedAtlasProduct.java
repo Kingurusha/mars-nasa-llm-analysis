@@ -4,7 +4,8 @@ import cz.cvut.fel.mars.servicedata.catalog.domain.AtlasProduct;
 
 import java.util.List;
 
-public record TransformedAtlasProduct (
+public record TransformedAtlasProduct(
         AtlasProduct atlasProduct,
         List<DownloadTask> downloadTasks
-){}
+) {
+}

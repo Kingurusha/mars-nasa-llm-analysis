@@ -11,7 +11,6 @@ public record AnalyzeRequest(
         @NotEmpty
         byte[] image,
 
-        @NotBlank
         String prompt,
 
         Map<String, Object> metadata,

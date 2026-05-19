@@ -1,11 +1,12 @@
 server:
   port: 8090
-  servlet:
-    encoding:
-      charset: UTF-8
-      enabled: true
-      force: true
 
 openai:
   api-key: ${OPENAI_API_KEY}
-  model: gpt-5-mini
+  model: ${OPENAI_MODEL:gpt-5-mini}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health

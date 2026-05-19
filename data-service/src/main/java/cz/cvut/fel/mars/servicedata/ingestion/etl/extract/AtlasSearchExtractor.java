@@ -5,6 +5,8 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import cz.cvut.fel.mars.servicedata.ingestion.domain.IngestionProfile;
 import cz.cvut.fel.mars.servicedata.ingestion.etl.config.AtlasIngestionProperties;
 import org.springframework.stereotype.Service;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import java.io.IOException;
 import java.net.URI;
@@ -24,6 +26,7 @@ public class AtlasSearchExtractor {
     private final HttpClient httpClient;
     private final ObjectMapper objectMapper;
     private final AtlasIngestionProperties atlasIngestionProperties;
+    private static final Logger log = LoggerFactory.getLogger(AtlasSearchExtractor.class);
 
     public AtlasSearchExtractor(
             HttpClient httpClient,
@@ -50,7 +53,7 @@ public class AtlasSearchExtractor {
                 atlasExtractRequest.extraParams()
         );
 
-        System.out.println("PROFILE=" + atlasExtractRequest.profileKey() + " URI=" + uri);
+        log.debug("Extracting Atlas page for profile={} uri={}", atlasExtractRequest.profileKey(), uri);
 
         HttpRequest request = HttpRequest.newBuilder(uri)
                 .GET()

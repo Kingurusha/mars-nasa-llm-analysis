@@ -6,7 +6,7 @@ from typing import List
 
 import numpy as np
 import torch
-from fastapi import FastAPI, Body, HTTPException, Request
+from fastapi import FastAPI, HTTPException, Request
 from pydantic import BaseModel
 from PIL import Image
 

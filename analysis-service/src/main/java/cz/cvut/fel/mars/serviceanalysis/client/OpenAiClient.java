@@ -81,9 +81,9 @@ public class OpenAiClient {
                     if (resp.statusCode().isError()) {
                         return resp.bodyToMono(String.class)
                                 .defaultIfEmpty("")
-                                .flatMap(err -> Mono.error(new RuntimeException(
-                                        "OpenAI error " + resp.statusCode().value() + ": " + err
-                                )));
+                                .flatMap(errorBody -> Mono.error(
+                                        new OpenAiRequestException(resp.statusCode(), errorBody)
+                                ));
                     }
                     return resp.bodyToMono(Map.class);
                 })

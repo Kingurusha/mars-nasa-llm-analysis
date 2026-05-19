@@ -12,6 +12,8 @@ import cz.cvut.fel.mars.servicedata.ingestion.etl.transform.TransformedAtlasProd
 import cz.cvut.fel.mars.servicedata.ingestion.service.IngestionProfileService;
 import cz.cvut.fel.mars.servicedata.ingestion.service.IngestionStateService;
 import org.springframework.stereotype.Component;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 import java.util.List;
 import java.util.Map;
@@ -25,6 +27,7 @@ public class AtlasIngestionRunner {
     private final AtlasLoadService atlasLoadService;
     private final IngestionStateService ingestionStateService;
     private final IngestionProfileService ingestionProfileService;
+    private static final Logger log = LoggerFactory.getLogger(AtlasIngestionRunner.class);
 
     public AtlasIngestionRunner(
             AtlasSearchExtractor atlasSearchExtractor,
@@ -44,7 +47,7 @@ public class AtlasIngestionRunner {
         List<IngestionProfile> profilesToRun = ingestionProfileService.findEnabledProfiles();
 
         if (profilesToRun.isEmpty()) {
-            System.out.println("No enabled ingestion profiles found");
+            log.info("No enabled ingestion profiles found");
             return;
         }
 
@@ -67,7 +70,7 @@ public class AtlasIngestionRunner {
 
         while (pagesProcessed < maxPages) {
             if (!isProfileStillEnabled(profileKey)) {
-                System.out.println("Stopping ingestion for disabled profile: " + profileKey);
+                log.info("Stopping ingestion for disabled profile: {}", profileKey);
                 return;
             }
 
@@ -91,7 +94,7 @@ public class AtlasIngestionRunner {
                 JsonNode doc = atlasExtractPage.docs().get(i);
 
                 if (!isProfileStillEnabled(profileKey)) {
-                    System.out.println("Stopping ingestion for disabled profile: " + profileKey);
+                    log.info("Stopping ingestion for disabled profile: {}", profileKey);
                     return;
                 }
 
@@ -129,7 +132,7 @@ public class AtlasIngestionRunner {
                 .filter(IngestionProfile::isEnabled)
                 .ifPresentOrElse(
                         this::runProfile,
-                        () -> System.out.println("Enabled ingestion profile not found: " + profileKey)
+                        () -> log.warn("Enabled ingestion profile not found: {}", profileKey)
                 );
     }
 

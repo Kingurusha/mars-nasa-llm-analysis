@@ -167,7 +167,7 @@ public class AtlasProduct {
      * Used for galleries and preview lists where minimal file size is required.
      */
     @Column(name = "atlas_thumbnail_url")
-        private String atlasThumbnailUrl;
+    private String atlasThumbnailUrl;
 
     /**
      * Timestamp indicating when the product was ingested into the local system.

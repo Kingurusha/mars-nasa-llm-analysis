@@ -22,8 +22,12 @@ public class EmbeddingClient {
                 .retrieve()
                 .body(EmbedResponse.class);
 
-        if (resp == null || resp.vector() == null) throw new IllegalStateException("null resp");
-        if (resp.dim() != 512) throw new IllegalStateException("Unexpected dim " + resp.dim());
+        if (resp == null || resp.vector() == null) {
+            throw new IllegalStateException("Embedding service returned empty image embedding response");
+        }
+        if (resp.dim() != 512) {
+            throw new IllegalStateException("Unexpected image embedding dimension: " + resp.dim());
+        }
         return resp.vector();
     }
     public float[] embedText(String text) {
@@ -35,8 +39,13 @@ public class EmbeddingClient {
                 .retrieve()
                 .body(EmbedResponse.class);
 
-        if (resp == null || resp.vector() == null) throw new IllegalStateException("Embedding service returned null");
-        if (resp.dim() != 512) throw new IllegalStateException("Unexpected dim: " + resp.dim());
+        if (resp == null || resp.vector() == null) {
+            throw new IllegalStateException("Embedding service returned empty text embedding response");
+        }
+
+        if (resp.dim() != 512) {
+            throw new IllegalStateException("Unexpected text embedding dimension: " + resp.dim());
+        }
         return resp.vector();
     }
 
