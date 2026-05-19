@@ -1,21 +1,25 @@
 package cz.cvut.fel.mars.serviceanalysis.service;
 
+import cz.cvut.fel.mars.serviceanalysis.api.dto.AnalyzeRequest;
+import cz.cvut.fel.mars.serviceanalysis.api.dto.AnalyzeResponse;
 import cz.cvut.fel.mars.serviceanalysis.client.OpenAiClient;
-import cz.cvut.fel.mars.serviceanalysis.client.ServiceDataClient;
 import org.springframework.stereotype.Service;
 import reactor.core.publisher.Mono;
 
 @Service
 public class AnalyzeService {
-    private final ServiceDataClient serviceDataClient;
     private final OpenAiClient openAiClient;
 
-    public AnalyzeService(ServiceDataClient serviceDataClient, OpenAiClient openAiClient) {
-        this.serviceDataClient = serviceDataClient;
+    public AnalyzeService(OpenAiClient openAiClient) {
         this.openAiClient = openAiClient;
     }
 
-    public Mono<String> analyze(String bucket, String objectKey, String question) {
-        return serviceDataClient.fetchObjectBytes(bucket, objectKey).flatMap(bytes -> openAiClient.analyzeImage(bytes, question));
+    public Mono<AnalyzeResponse> analyze(AnalyzeRequest request) {
+        return openAiClient.analyzeImage(
+                request.image(),
+                request.mimeType(),
+                request.metadata(),
+                request.prompt()
+        );
     }
 }

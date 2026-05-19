@@ -1,0 +1,3 @@
+atlas:
+  ingestion:
+    base-url: "https://pds-imaging.jpl.nasa.gov/solr/pds_archives/search"
