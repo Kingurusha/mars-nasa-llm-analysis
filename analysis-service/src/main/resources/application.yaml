@@ -1,5 +1,10 @@
 server:
-  port: 8090
+  port: ${SERVER_PORT:8090}
+
+spring:
+  http:
+    codecs:
+      max-in-memory-size: 10MB
 
 openai:
   api-key: ${OPENAI_API_KEY}

@@ -1,0 +1,155 @@
+version: "3.8"
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: mars-postgres
+    restart: always
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: mars-qdrant
+    restart: always
+    volumes:
+      - qdrant_data:/qdrant/storage
+    ports:
+      - "127.0.0.1:6333:6333"
+      - "127.0.0.1:6334:6334"
+
+  minio:
+    image: minio/minio:latest
+    container_name: mars-minio
+    restart: always
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    volumes:
+      - minio_data:/data
+    ports:
+      - "127.0.0.1:9000:9000"
+      - "127.0.0.1:9001:9001"
+
+  minio-init:
+    image: minio/mc:latest
+    container_name: mars-minio-init
+    depends_on:
+      - minio
+    entrypoint: >
+      /bin/sh -c "
+      sleep 7;
+      mc alias set local http://minio:9000 ${MINIO_ROOT_USER} ${MINIO_ROOT_PASSWORD};
+      mc mb -p local/${MINIO_BUCKET} || true;
+      mc anonymous set download local/${MINIO_BUCKET} || true;
+      exit 0;
+      "
+
+  embedding-service:
+    build:
+      context: ./embedding-service
+    container_name: mars-embedding-service
+    restart: always
+    environment:
+      PORT: 8000
+      SERVER_PORT: 8000
+    ports:
+      - "127.0.0.1:8000:8000"
+
+  analysis-service:
+    build:
+      context: ./analysis-service
+    container_name: mars-analysis-service
+    restart: always
+    environment:
+      SERVER_PORT: 8082
+      OPENAI_API_KEY: ${OPENAI_API_KEY}
+    ports:
+      - "127.0.0.1:8082:8082"
+
+  data-service:
+    build:
+      context: ./data-service
+    container_name: mars-data-service
+    restart: always
+    depends_on:
+      - postgres
+      - qdrant
+      - minio
+      - embedding-service
+    environment:
+      SERVER_PORT: 8083
+
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB}
+      SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER}
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD}
+      SPRING_JPA_HIBERNATE_DDL_AUTO: update
+
+      QDRANT_HOST: qdrant
+      QDRANT_PORT: 6333
+      QDRANT_URL: http://qdrant:6333
+
+      MINIO_ENDPOINT: http://minio:9000
+      MINIO_URL: http://minio:9000
+      MINIO_ACCESS_KEY: ${MINIO_ROOT_USER}
+      MINIO_SECRET_KEY: ${MINIO_ROOT_PASSWORD}
+      MINIO_BUCKET: ${MINIO_BUCKET}
+
+      EMBEDDING_SERVICE_URL: http://embedding-service:8000
+      EMBEDDING_SERVICE_BASE_URL: http://embedding-service:8000
+    ports:
+      - "127.0.0.1:8083:8083"
+
+  backend-web:
+    build:
+      context: ./backend-web
+    container_name: mars-backend-web
+    restart: always
+    depends_on:
+      - postgres
+      - data-service
+      - analysis-service
+    environment:
+      SERVER_PORT: 8081
+
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB}
+      SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER}
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD}
+      SPRING_JPA_HIBERNATE_DDL_AUTO: update
+
+      CATALOG_SERVICE_BASE_URL: http://data-service:8083
+      CATALOG_SERVICE_TIMEOUT_SECONDS: 10
+
+      ANALYSIS_SERVICE_BASE_URL: http://analysis-service:8082
+      ANALYSIS_SERVICE_TIMEOUT_SECONDS: 60
+
+      JWT_SECRET: ${JWT_SECRET}
+      JWT_EXPIRATION_MINUTES: ${JWT_EXPIRATION_MINUTES}
+
+      CORS_ALLOWED_ORIGINS: http://16.171.22.13,http://localhost:3000,http://localhost:5173
+    ports:
+      - "127.0.0.1:8081:8081"
+
+  frontend-web:
+    build:
+      context: ./frontend-web
+      args:
+        VITE_API_URL: /api
+    container_name: mars-frontend-web
+    restart: always
+    depends_on:
+      - backend-web
+    ports:
+      - "127.0.0.1:3000:80"
+
+volumes:
+  postgres_data:
+  qdrant_data:
+  minio_data:
