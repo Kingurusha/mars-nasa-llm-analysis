@@ -1,0 +1,3253 @@
+{
+  "summary": {
+    "anchors": 30,
+    "k": 5,
+    "repeated_runs_per_anchor": 5,
+    "self_exclusion_pass_rate": 1.0,
+    "self_exclusion_error_rate": 0.0,
+    "mean_repeated_overlap_at_k": 1.0,
+    "mean_reciprocal_at_k": 0.2867
+  },
+  "results": [
+    {
+      "anchor_case_id": "s001",
+      "anchor_product_id": "ESP_044177_1780_RED",
+      "category": "large_crater",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.0,
+      "reciprocal_pairs": 0,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044244_2155_RED ESP_043888_2155_RED ESP_044876_1800_RED ESP_044108_1755_RED ESP_044033_2155_RED",
+      "runs": [
+        [
+          "ESP_044244_2155_RED",
+          "ESP_043888_2155_RED",
+          "ESP_044876_1800_RED",
+          "ESP_044108_1755_RED",
+          "ESP_044033_2155_RED"
+        ],
+        [
+          "ESP_044244_2155_RED",
+          "ESP_043888_2155_RED",
+          "ESP_044876_1800_RED",
+          "ESP_044108_1755_RED",
+          "ESP_044033_2155_RED"
+        ],
+        [
+          "ESP_044244_2155_RED",
+          "ESP_043888_2155_RED",
+          "ESP_044876_1800_RED",
+          "ESP_044108_1755_RED",
+          "ESP_044033_2155_RED"
+        ],
+        [
+          "ESP_044244_2155_RED",
+          "ESP_043888_2155_RED",
+          "ESP_044876_1800_RED",
+          "ESP_044108_1755_RED",
+          "ESP_044033_2155_RED"
+        ],
+        [
+          "ESP_044244_2155_RED",
+          "ESP_043888_2155_RED",
+          "ESP_044876_1800_RED",
+          "ESP_044108_1755_RED",
+          "ESP_044033_2155_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044244_2155_RED",
+          "reverse_similar_ids": [
+            "ESP_043888_2155_RED",
+            "ESP_044033_2155_RED",
+            "ESP_044510_1755_RED",
+            "ESP_044108_1755_RED",
+            "ESP_044007_2150_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043888_2155_RED",
+          "reverse_similar_ids": [
+            "ESP_044244_2155_RED",
+            "ESP_044033_2155_RED",
+            "ESP_044310_2150_RED",
+            "ESP_044108_1755_RED",
+            "ESP_044007_2150_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044876_1800_RED",
+          "reverse_similar_ids": [
+            "ESP_044164_1795_RED",
+            "ESP_044244_2155_RED",
+            "ESP_043888_2155_RED",
+            "ESP_044033_2155_RED",
+            "ESP_044007_2150_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044108_1755_RED",
+          "reverse_similar_ids": [
+            "ESP_044007_2150_RED",
+            "ESP_044244_2155_RED",
+            "ESP_043888_2155_RED",
+            "ESP_044033_2155_RED",
+            "ESP_044103_1730_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044033_2155_RED",
+          "reverse_similar_ids": [
+            "ESP_043888_2155_RED",
+            "ESP_044244_2155_RED",
+            "ESP_044108_1755_RED",
+            "ESP_044876_1800_RED",
+            "ESP_044510_1755_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s002",
+      "anchor_product_id": "ESP_044414_2660_RED",
+      "category": "dunes",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.0,
+      "reciprocal_pairs": 0,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_043720_1715_RED ESP_044228_1440_RED ESP_044298_1730_RED ESP_043626_1685_RED ESP_043994_2225_RED",
+      "runs": [
+        [
+          "ESP_043720_1715_RED",
+          "ESP_044228_1440_RED",
+          "ESP_044298_1730_RED",
+          "ESP_043626_1685_RED",
+          "ESP_043994_2225_RED"
+        ],
+        [
+          "ESP_043720_1715_RED",
+          "ESP_044228_1440_RED",
+          "ESP_044298_1730_RED",
+          "ESP_043626_1685_RED",
+          "ESP_043994_2225_RED"
+        ],
+        [
+          "ESP_043720_1715_RED",
+          "ESP_044228_1440_RED",
+          "ESP_044298_1730_RED",
+          "ESP_043626_1685_RED",
+          "ESP_043994_2225_RED"
+        ],
+        [
+          "ESP_043720_1715_RED",
+          "ESP_044228_1440_RED",
+          "ESP_044298_1730_RED",
+          "ESP_043626_1685_RED",
+          "ESP_043994_2225_RED"
+        ],
+        [
+          "ESP_043720_1715_RED",
+          "ESP_044228_1440_RED",
+          "ESP_044298_1730_RED",
+          "ESP_043626_1685_RED",
+          "ESP_043994_2225_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_043720_1715_RED",
+          "reverse_similar_ids": [
+            "ESP_044838_1790_RED",
+            "ESP_044728_1820_RED",
+            "ESP_043957_1810_RED",
+            "ESP_043907_1650_RED",
+            "ESP_044659_2080_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044228_1440_RED",
+          "reverse_similar_ids": [
+            "ESP_044073_1655_RED",
+            "ESP_044218_1655_RED",
+            "ESP_043999_1320_RED",
+            "ESP_044659_2080_RED",
+            "ESP_044189_2310_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044298_1730_RED",
+          "reverse_similar_ids": [
+            "ESP_044228_1440_RED",
+            "ESP_043918_1770_RED",
+            "ESP_043577_1915_RED",
+            "ESP_044659_2080_RED",
+            "ESP_043706_1455_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043626_1685_RED",
+          "reverse_similar_ids": [
+            "ESP_044069_1860_RED",
+            "ESP_044325_1700_RED",
+            "ESP_044655_1730_RED",
+            "ESP_044363_2175_RED",
+            "ESP_044189_2310_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043994_2225_RED",
+          "reverse_similar_ids": [
+            "ESP_044205_2225_RED",
+            "ESP_044363_2175_RED",
+            "ESP_044122_2335_RED",
+            "ESP_043652_1670_RED",
+            "ESP_043626_1685_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s003",
+      "anchor_product_id": "ESP_044783_2585_RED",
+      "category": "valley_or_dunes",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.2,
+      "reciprocal_pairs": 1,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044925_2625_RED ESP_044675_1450_RED ESP_044796_2610_RED ESP_044034_1645_RED ESP_044414_2660_RED",
+      "runs": [
+        [
+          "ESP_044925_2625_RED",
+          "ESP_044675_1450_RED",
+          "ESP_044796_2610_RED",
+          "ESP_044034_1645_RED",
+          "ESP_044414_2660_RED"
+        ],
+        [
+          "ESP_044925_2625_RED",
+          "ESP_044675_1450_RED",
+          "ESP_044796_2610_RED",
+          "ESP_044034_1645_RED",
+          "ESP_044414_2660_RED"
+        ],
+        [
+          "ESP_044925_2625_RED",
+          "ESP_044675_1450_RED",
+          "ESP_044796_2610_RED",
+          "ESP_044034_1645_RED",
+          "ESP_044414_2660_RED"
+        ],
+        [
+          "ESP_044925_2625_RED",
+          "ESP_044675_1450_RED",
+          "ESP_044796_2610_RED",
+          "ESP_044034_1645_RED",
+          "ESP_044414_2660_RED"
+        ],
+        [
+          "ESP_044925_2625_RED",
+          "ESP_044675_1450_RED",
+          "ESP_044796_2610_RED",
+          "ESP_044034_1645_RED",
+          "ESP_044414_2660_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044925_2625_RED",
+          "reverse_similar_ids": [
+            "ESP_044667_2610_RED",
+            "ESP_044863_2470_RED",
+            "ESP_044903_2025_RED",
+            "ESP_044675_1450_RED",
+            "ESP_044783_2585_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044675_1450_RED",
+          "reverse_similar_ids": [
+            "ESP_043626_1685_RED",
+            "ESP_044789_2035_RED",
+            "ESP_044122_2335_RED",
+            "ESP_044338_1690_RED",
+            "ESP_044286_1720_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044796_2610_RED",
+          "reverse_similar_ids": [
+            "ESP_044706_2670_RED",
+            "ESP_044667_2610_RED",
+            "ESP_044675_1450_RED",
+            "ESP_044812_1645_RED",
+            "ESP_044905_1665_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044034_1645_RED",
+          "reverse_similar_ids": [
+            "ESP_044681_1725_RED",
+            "ESP_044074_1665_RED",
+            "ESP_044233_1750_RED",
+            "ESP_043599_1650_RED",
+            "ESP_044764_1505_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044414_2660_RED",
+          "reverse_similar_ids": [
+            "ESP_043720_1715_RED",
+            "ESP_044228_1440_RED",
+            "ESP_044298_1730_RED",
+            "ESP_043626_1685_RED",
+            "ESP_043994_2225_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s004",
+      "anchor_product_id": "ESP_043963_1550_COLOR",
+      "category": "layered_terrain",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.2,
+      "reciprocal_pairs": 1,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044741_1550_COLOR ESP_043858_1485_COLOR ESP_043771_2225_COLOR ESP_044808_1565_COLOR ESP_043837_2285_COLOR",
+      "runs": [
+        [
+          "ESP_044741_1550_COLOR",
+          "ESP_043858_1485_COLOR",
+          "ESP_043771_2225_COLOR",
+          "ESP_044808_1565_COLOR",
+          "ESP_043837_2285_COLOR"
+        ],
+        [
+          "ESP_044741_1550_COLOR",
+          "ESP_043858_1485_COLOR",
+          "ESP_043771_2225_COLOR",
+          "ESP_044808_1565_COLOR",
+          "ESP_043837_2285_COLOR"
+        ],
+        [
+          "ESP_044741_1550_COLOR",
+          "ESP_043858_1485_COLOR",
+          "ESP_043771_2225_COLOR",
+          "ESP_044808_1565_COLOR",
+          "ESP_043837_2285_COLOR"
+        ],
+        [
+          "ESP_044741_1550_COLOR",
+          "ESP_043858_1485_COLOR",
+          "ESP_043771_2225_COLOR",
+          "ESP_044808_1565_COLOR",
+          "ESP_043837_2285_COLOR"
+        ],
+        [
+          "ESP_044741_1550_COLOR",
+          "ESP_043858_1485_COLOR",
+          "ESP_043771_2225_COLOR",
+          "ESP_044808_1565_COLOR",
+          "ESP_043837_2285_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044741_1550_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043963_1550_COLOR",
+            "ESP_043771_2225_COLOR",
+            "ESP_043837_2285_COLOR",
+            "ESP_043858_1485_COLOR",
+            "ESP_044808_1565_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043858_1485_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044503_1610_COLOR",
+            "ESP_043587_1535_COLOR",
+            "ESP_044342_1500_COLOR",
+            "ESP_043697_1475_COLOR",
+            "ESP_044431_1565_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043771_2225_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043837_2285_COLOR",
+            "ESP_044677_2310_COLOR",
+            "ESP_044808_1565_COLOR",
+            "ESP_044322_2215_COLOR",
+            "ESP_044139_1800_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044808_1565_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043587_1535_COLOR",
+            "ESP_044413_1550_COLOR",
+            "ESP_044302_1885_COLOR",
+            "ESP_044139_1800_COLOR",
+            "ESP_044518_1670_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043837_2285_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043771_2225_COLOR",
+            "ESP_044044_2160_COLOR",
+            "ESP_044139_1800_COLOR",
+            "ESP_043564_2305_COLOR",
+            "ESP_043792_1675_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s005",
+      "anchor_product_id": "ESP_044675_1450_RED",
+      "category": "streaks_or_plain",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.2,
+      "reciprocal_pairs": 1,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_043626_1685_RED ESP_044789_2035_RED ESP_044122_2335_RED ESP_044338_1690_RED ESP_044286_1720_RED",
+      "runs": [
+        [
+          "ESP_043626_1685_RED",
+          "ESP_044789_2035_RED",
+          "ESP_044122_2335_RED",
+          "ESP_044338_1690_RED",
+          "ESP_044286_1720_RED"
+        ],
+        [
+          "ESP_043626_1685_RED",
+          "ESP_044789_2035_RED",
+          "ESP_044122_2335_RED",
+          "ESP_044338_1690_RED",
+          "ESP_044286_1720_RED"
+        ],
+        [
+          "ESP_043626_1685_RED",
+          "ESP_044789_2035_RED",
+          "ESP_044122_2335_RED",
+          "ESP_044338_1690_RED",
+          "ESP_044286_1720_RED"
+        ],
+        [
+          "ESP_043626_1685_RED",
+          "ESP_044789_2035_RED",
+          "ESP_044122_2335_RED",
+          "ESP_044338_1690_RED",
+          "ESP_044286_1720_RED"
+        ],
+        [
+          "ESP_043626_1685_RED",
+          "ESP_044789_2035_RED",
+          "ESP_044122_2335_RED",
+          "ESP_044338_1690_RED",
+          "ESP_044286_1720_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_043626_1685_RED",
+          "reverse_similar_ids": [
+            "ESP_044069_1860_RED",
+            "ESP_044325_1700_RED",
+            "ESP_044655_1730_RED",
+            "ESP_044363_2175_RED",
+            "ESP_044189_2310_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044789_2035_RED",
+          "reverse_similar_ids": [
+            "ESP_043577_1915_RED",
+            "ESP_044894_2115_RED",
+            "ESP_043652_1670_RED",
+            "ESP_044377_1650_RED",
+            "ESP_044825_1630_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044122_2335_RED",
+          "reverse_similar_ids": [
+            "ESP_044205_2225_RED",
+            "ESP_043652_1670_RED",
+            "ESP_044707_2285_RED",
+            "ESP_044363_2175_RED",
+            "ESP_044751_2050_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044338_1690_RED",
+          "reverse_similar_ids": [
+            "ESP_044826_1690_RED",
+            "ESP_044675_1450_RED",
+            "ESP_043706_1455_RED",
+            "ESP_044233_1750_RED",
+            "ESP_044653_1915_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044286_1720_RED",
+          "reverse_similar_ids": [
+            "ESP_044061_1665_RED",
+            "ESP_044905_1665_RED",
+            "ESP_043626_1685_RED",
+            "ESP_044069_1860_RED",
+            "ESP_044891_1665_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s006",
+      "anchor_product_id": "ESP_044165_2575_RED",
+      "category": "polygonal_patterns",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 1.0,
+      "reciprocal_pairs": 5,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044007_2575_RED ESP_044917_2575_RED ESP_044864_2575_RED ESP_044851_2580_RED ESP_044390_2555_RED",
+      "runs": [
+        [
+          "ESP_044007_2575_RED",
+          "ESP_044917_2575_RED",
+          "ESP_044864_2575_RED",
+          "ESP_044851_2580_RED",
+          "ESP_044390_2555_RED"
+        ],
+        [
+          "ESP_044007_2575_RED",
+          "ESP_044917_2575_RED",
+          "ESP_044864_2575_RED",
+          "ESP_044851_2580_RED",
+          "ESP_044390_2555_RED"
+        ],
+        [
+          "ESP_044007_2575_RED",
+          "ESP_044917_2575_RED",
+          "ESP_044864_2575_RED",
+          "ESP_044851_2580_RED",
+          "ESP_044390_2555_RED"
+        ],
+        [
+          "ESP_044007_2575_RED",
+          "ESP_044917_2575_RED",
+          "ESP_044864_2575_RED",
+          "ESP_044851_2580_RED",
+          "ESP_044390_2555_RED"
+        ],
+        [
+          "ESP_044007_2575_RED",
+          "ESP_044917_2575_RED",
+          "ESP_044864_2575_RED",
+          "ESP_044851_2580_RED",
+          "ESP_044390_2555_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044007_2575_RED",
+          "reverse_similar_ids": [
+            "ESP_044165_2575_RED",
+            "ESP_044917_2575_RED",
+            "ESP_044864_2575_RED",
+            "ESP_044851_2580_RED",
+            "ESP_044218_2580_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044917_2575_RED",
+          "reverse_similar_ids": [
+            "ESP_044864_2575_RED",
+            "ESP_044851_2580_RED",
+            "ESP_044165_2575_RED",
+            "ESP_044007_2575_RED",
+            "ESP_044390_2555_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044864_2575_RED",
+          "reverse_similar_ids": [
+            "ESP_044917_2575_RED",
+            "ESP_044851_2580_RED",
+            "ESP_044165_2575_RED",
+            "ESP_044390_2555_RED",
+            "ESP_044007_2575_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044851_2580_RED",
+          "reverse_similar_ids": [
+            "ESP_044917_2575_RED",
+            "ESP_044864_2575_RED",
+            "ESP_044390_2555_RED",
+            "ESP_044165_2575_RED",
+            "ESP_044007_2575_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044390_2555_RED",
+          "reverse_similar_ids": [
+            "ESP_044851_2580_RED",
+            "ESP_044864_2575_RED",
+            "ESP_044917_2575_RED",
+            "ESP_044799_2540_RED",
+            "ESP_044165_2575_RED"
+          ],
+          "is_reciprocal": true
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s007",
+      "anchor_product_id": "ESP_044355_1915_RED",
+      "category": "channels_or_scarp",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.2,
+      "reciprocal_pairs": 1,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_043577_1915_RED ESP_043565_2180_RED ESP_044298_1730_RED ESP_044789_2035_RED ESP_044675_1450_RED",
+      "runs": [
+        [
+          "ESP_043577_1915_RED",
+          "ESP_043565_2180_RED",
+          "ESP_044298_1730_RED",
+          "ESP_044789_2035_RED",
+          "ESP_044675_1450_RED"
+        ],
+        [
+          "ESP_043577_1915_RED",
+          "ESP_043565_2180_RED",
+          "ESP_044298_1730_RED",
+          "ESP_044789_2035_RED",
+          "ESP_044675_1450_RED"
+        ],
+        [
+          "ESP_043577_1915_RED",
+          "ESP_043565_2180_RED",
+          "ESP_044298_1730_RED",
+          "ESP_044789_2035_RED",
+          "ESP_044675_1450_RED"
+        ],
+        [
+          "ESP_043577_1915_RED",
+          "ESP_043565_2180_RED",
+          "ESP_044298_1730_RED",
+          "ESP_044789_2035_RED",
+          "ESP_044675_1450_RED"
+        ],
+        [
+          "ESP_043577_1915_RED",
+          "ESP_043565_2180_RED",
+          "ESP_044298_1730_RED",
+          "ESP_044789_2035_RED",
+          "ESP_044675_1450_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_043577_1915_RED",
+          "reverse_similar_ids": [
+            "ESP_044355_1915_RED",
+            "ESP_044789_2035_RED",
+            "ESP_044298_1730_RED",
+            "ESP_043721_2035_RED",
+            "ESP_044233_1750_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043565_2180_RED",
+          "reverse_similar_ids": [
+            "ESP_044171_2130_RED",
+            "ESP_043662_2235_RED",
+            "ESP_043603_2045_RED",
+            "ESP_043728_2240_RED",
+            "ESP_043834_2160_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044298_1730_RED",
+          "reverse_similar_ids": [
+            "ESP_044228_1440_RED",
+            "ESP_043918_1770_RED",
+            "ESP_043577_1915_RED",
+            "ESP_044659_2080_RED",
+            "ESP_043706_1455_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044789_2035_RED",
+          "reverse_similar_ids": [
+            "ESP_043577_1915_RED",
+            "ESP_044894_2115_RED",
+            "ESP_043652_1670_RED",
+            "ESP_044377_1650_RED",
+            "ESP_044825_1630_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044675_1450_RED",
+          "reverse_similar_ids": [
+            "ESP_043626_1685_RED",
+            "ESP_044789_2035_RED",
+            "ESP_044122_2335_RED",
+            "ESP_044338_1690_RED",
+            "ESP_044286_1720_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s008",
+      "anchor_product_id": "ESP_044826_1690_COLOR",
+      "category": "color_variation",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.0,
+      "reciprocal_pairs": 0,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044342_1500_COLOR ESP_044377_1650_COLOR ESP_044413_1550_COLOR ESP_043885_1665_COLOR ESP_044123_2355_COLOR",
+      "runs": [
+        [
+          "ESP_044342_1500_COLOR",
+          "ESP_044377_1650_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043885_1665_COLOR",
+          "ESP_044123_2355_COLOR"
+        ],
+        [
+          "ESP_044342_1500_COLOR",
+          "ESP_044377_1650_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043885_1665_COLOR",
+          "ESP_044123_2355_COLOR"
+        ],
+        [
+          "ESP_044342_1500_COLOR",
+          "ESP_044377_1650_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043885_1665_COLOR",
+          "ESP_044123_2355_COLOR"
+        ],
+        [
+          "ESP_044342_1500_COLOR",
+          "ESP_044377_1650_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043885_1665_COLOR",
+          "ESP_044123_2355_COLOR"
+        ],
+        [
+          "ESP_044342_1500_COLOR",
+          "ESP_044377_1650_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043885_1665_COLOR",
+          "ESP_044123_2355_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044342_1500_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043854_1505_COLOR",
+            "ESP_044183_1495_COLOR",
+            "ESP_043946_1415_COLOR",
+            "ESP_044413_1550_COLOR",
+            "ESP_043973_1450_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044377_1650_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043792_1675_COLOR",
+            "ESP_044909_1450_COLOR",
+            "ESP_043885_1665_COLOR",
+            "ESP_043611_1605_COLOR",
+            "ESP_043669_1935_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044413_1550_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044070_1570_COLOR",
+            "ESP_044183_1495_COLOR",
+            "ESP_044342_1500_COLOR",
+            "ESP_044808_1565_COLOR",
+            "ESP_043854_1505_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043885_1665_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044413_1550_COLOR",
+            "ESP_044342_1500_COLOR",
+            "ESP_043708_1810_COLOR",
+            "ESP_044183_1495_COLOR",
+            "ESP_043854_1505_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044123_2355_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044122_2335_COLOR",
+            "ESP_044351_1665_COLOR",
+            "ESP_044873_1990_COLOR",
+            "ESP_044259_1785_COLOR",
+            "ESP_044187_1750_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s009",
+      "anchor_product_id": "ESP_043979_2535_COLOR",
+      "category": "chaotic_or_dark_terrain",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.0,
+      "reciprocal_pairs": 0,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_043751_2565_COLOR ESP_044804_2605_RED ESP_043896_2565_COLOR ESP_043716_2540_COLOR ESP_044335_2650_COLOR",
+      "runs": [
+        [
+          "ESP_043751_2565_COLOR",
+          "ESP_044804_2605_RED",
+          "ESP_043896_2565_COLOR",
+          "ESP_043716_2540_COLOR",
+          "ESP_044335_2650_COLOR"
+        ],
+        [
+          "ESP_043751_2565_COLOR",
+          "ESP_044804_2605_RED",
+          "ESP_043896_2565_COLOR",
+          "ESP_043716_2540_COLOR",
+          "ESP_044335_2650_COLOR"
+        ],
+        [
+          "ESP_043751_2565_COLOR",
+          "ESP_044804_2605_RED",
+          "ESP_043896_2565_COLOR",
+          "ESP_043716_2540_COLOR",
+          "ESP_044335_2650_COLOR"
+        ],
+        [
+          "ESP_043751_2565_COLOR",
+          "ESP_044804_2605_RED",
+          "ESP_043896_2565_COLOR",
+          "ESP_043716_2540_COLOR",
+          "ESP_044335_2650_COLOR"
+        ],
+        [
+          "ESP_043751_2565_COLOR",
+          "ESP_044804_2605_RED",
+          "ESP_043896_2565_COLOR",
+          "ESP_043716_2540_COLOR",
+          "ESP_044335_2650_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_043751_2565_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043896_2565_COLOR",
+            "ESP_044382_2130_COLOR",
+            "ESP_044516_2570_COLOR",
+            "ESP_044674_2630_COLOR",
+            "ESP_044740_2565_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044804_2605_RED",
+          "reverse_similar_ids": [
+            "ESP_044334_2305_RED",
+            "ESP_044684_2615_RED",
+            "ESP_044806_2565_RED",
+            "ESP_043774_2615_RED",
+            "ESP_044799_2540_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043896_2565_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043843_2570_COLOR",
+            "ESP_043632_2570_COLOR",
+            "ESP_043751_2565_COLOR",
+            "ESP_044384_2565_COLOR",
+            "ESP_044674_2630_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043716_2540_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043997_2605_COLOR",
+            "ESP_044896_2610_COLOR",
+            "ESP_044051_2615_COLOR",
+            "ESP_044863_2470_COLOR",
+            "ESP_043712_2220_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044335_2650_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044757_2650_COLOR",
+            "ESP_044328_1515_COLOR",
+            "ESP_044258_1715_COLOR",
+            "ESP_044783_2585_COLOR",
+            "ESP_044086_2185_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s010",
+      "anchor_product_id": "ESP_044876_1800_RED",
+      "category": "crater_deposits",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.4,
+      "reciprocal_pairs": 2,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044164_1795_RED ESP_044244_2155_RED ESP_043888_2155_RED ESP_044033_2155_RED ESP_044007_2150_RED",
+      "runs": [
+        [
+          "ESP_044164_1795_RED",
+          "ESP_044244_2155_RED",
+          "ESP_043888_2155_RED",
+          "ESP_044033_2155_RED",
+          "ESP_044007_2150_RED"
+        ],
+        [
+          "ESP_044164_1795_RED",
+          "ESP_044244_2155_RED",
+          "ESP_043888_2155_RED",
+          "ESP_044033_2155_RED",
+          "ESP_044007_2150_RED"
+        ],
+        [
+          "ESP_044164_1795_RED",
+          "ESP_044244_2155_RED",
+          "ESP_043888_2155_RED",
+          "ESP_044033_2155_RED",
+          "ESP_044007_2150_RED"
+        ],
+        [
+          "ESP_044164_1795_RED",
+          "ESP_044244_2155_RED",
+          "ESP_043888_2155_RED",
+          "ESP_044033_2155_RED",
+          "ESP_044007_2150_RED"
+        ],
+        [
+          "ESP_044164_1795_RED",
+          "ESP_044244_2155_RED",
+          "ESP_043888_2155_RED",
+          "ESP_044033_2155_RED",
+          "ESP_044007_2150_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044164_1795_RED",
+          "reverse_similar_ids": [
+            "ESP_044876_1800_RED",
+            "ESP_044516_1710_RED",
+            "ESP_044048_1740_RED",
+            "ESP_043666_1525_RED",
+            "ESP_043567_1880_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044244_2155_RED",
+          "reverse_similar_ids": [
+            "ESP_043888_2155_RED",
+            "ESP_044033_2155_RED",
+            "ESP_044510_1755_RED",
+            "ESP_044108_1755_RED",
+            "ESP_044007_2150_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043888_2155_RED",
+          "reverse_similar_ids": [
+            "ESP_044244_2155_RED",
+            "ESP_044033_2155_RED",
+            "ESP_044310_2150_RED",
+            "ESP_044108_1755_RED",
+            "ESP_044007_2150_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044033_2155_RED",
+          "reverse_similar_ids": [
+            "ESP_043888_2155_RED",
+            "ESP_044244_2155_RED",
+            "ESP_044108_1755_RED",
+            "ESP_044876_1800_RED",
+            "ESP_044510_1755_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044007_2150_RED",
+          "reverse_similar_ids": [
+            "ESP_044108_1755_RED",
+            "ESP_044833_2060_RED",
+            "ESP_044244_2155_RED",
+            "ESP_043567_1880_RED",
+            "ESP_044086_2185_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s011",
+      "anchor_product_id": "ESP_044115_2270_COLOR",
+      "category": "linear_features",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.8,
+      "reciprocal_pairs": 4,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044717_2205_COLOR ESP_043613_2230_COLOR ESP_044814_2270_COLOR ESP_043983_2275_COLOR ESP_043920_2270_COLOR",
+      "runs": [
+        [
+          "ESP_044717_2205_COLOR",
+          "ESP_043613_2230_COLOR",
+          "ESP_044814_2270_COLOR",
+          "ESP_043983_2275_COLOR",
+          "ESP_043920_2270_COLOR"
+        ],
+        [
+          "ESP_044717_2205_COLOR",
+          "ESP_043613_2230_COLOR",
+          "ESP_044814_2270_COLOR",
+          "ESP_043983_2275_COLOR",
+          "ESP_043920_2270_COLOR"
+        ],
+        [
+          "ESP_044717_2205_COLOR",
+          "ESP_043613_2230_COLOR",
+          "ESP_044814_2270_COLOR",
+          "ESP_043983_2275_COLOR",
+          "ESP_043920_2270_COLOR"
+        ],
+        [
+          "ESP_044717_2205_COLOR",
+          "ESP_043613_2230_COLOR",
+          "ESP_044814_2270_COLOR",
+          "ESP_043983_2275_COLOR",
+          "ESP_043920_2270_COLOR"
+        ],
+        [
+          "ESP_044717_2205_COLOR",
+          "ESP_043613_2230_COLOR",
+          "ESP_044814_2270_COLOR",
+          "ESP_043983_2275_COLOR",
+          "ESP_043920_2270_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044717_2205_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044115_2270_COLOR",
+            "ESP_043973_2220_COLOR",
+            "ESP_044814_2270_COLOR",
+            "ESP_043920_2270_COLOR",
+            "ESP_043723_1885_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043613_2230_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044814_2270_COLOR",
+            "ESP_044312_2225_COLOR",
+            "ESP_044115_2270_COLOR",
+            "ESP_043920_2270_COLOR",
+            "ESP_044756_2300_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044814_2270_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043613_2230_COLOR",
+            "ESP_044115_2270_COLOR",
+            "ESP_043920_2270_COLOR",
+            "ESP_044670_2280_COLOR",
+            "ESP_043723_1885_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043983_2275_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044115_2270_COLOR",
+            "ESP_044712_1895_COLOR",
+            "ESP_044675_2135_COLOR",
+            "ESP_044854_1595_COLOR",
+            "ESP_043613_2230_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043920_2270_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044677_2310_COLOR",
+            "ESP_044670_2280_COLOR",
+            "ESP_044814_2270_COLOR",
+            "ESP_043613_2230_COLOR",
+            "ESP_044312_2225_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s012",
+      "anchor_product_id": "ESP_044342_1500_COLOR",
+      "category": "fractured_or_parallel_lines",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.8,
+      "reciprocal_pairs": 4,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_043854_1505_COLOR ESP_044183_1495_COLOR ESP_043946_1415_COLOR ESP_044413_1550_COLOR ESP_043973_1450_COLOR",
+      "runs": [
+        [
+          "ESP_043854_1505_COLOR",
+          "ESP_044183_1495_COLOR",
+          "ESP_043946_1415_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043973_1450_COLOR"
+        ],
+        [
+          "ESP_043854_1505_COLOR",
+          "ESP_044183_1495_COLOR",
+          "ESP_043946_1415_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043973_1450_COLOR"
+        ],
+        [
+          "ESP_043854_1505_COLOR",
+          "ESP_044183_1495_COLOR",
+          "ESP_043946_1415_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043973_1450_COLOR"
+        ],
+        [
+          "ESP_043854_1505_COLOR",
+          "ESP_044183_1495_COLOR",
+          "ESP_043946_1415_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043973_1450_COLOR"
+        ],
+        [
+          "ESP_043854_1505_COLOR",
+          "ESP_044183_1495_COLOR",
+          "ESP_043946_1415_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043973_1450_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_043854_1505_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043920_1505_COLOR",
+            "ESP_044342_1500_COLOR",
+            "ESP_044183_1495_COLOR",
+            "ESP_043946_1415_COLOR",
+            "ESP_043973_1450_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044183_1495_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043854_1505_COLOR",
+            "ESP_043920_1505_COLOR",
+            "ESP_044342_1500_COLOR",
+            "ESP_043973_1450_COLOR",
+            "ESP_044500_1570_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043946_1415_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044342_1500_COLOR",
+            "ESP_043854_1505_COLOR",
+            "ESP_044413_1550_COLOR",
+            "ESP_044183_1495_COLOR",
+            "ESP_044330_1685_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044413_1550_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044070_1570_COLOR",
+            "ESP_044183_1495_COLOR",
+            "ESP_044342_1500_COLOR",
+            "ESP_044808_1565_COLOR",
+            "ESP_043854_1505_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043973_1450_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043920_1505_COLOR",
+            "ESP_044059_1560_COLOR",
+            "ESP_044183_1495_COLOR",
+            "ESP_043854_1505_COLOR",
+            "ESP_043633_1435_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s013",
+      "anchor_product_id": "ESP_044503_1610_COLOR",
+      "category": "fractured_surface",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 1.0,
+      "reciprocal_pairs": 5,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044767_1695_COLOR ESP_044431_1565_COLOR ESP_043587_1535_COLOR ESP_043765_1445_COLOR ESP_043697_1475_COLOR",
+      "runs": [
+        [
+          "ESP_044767_1695_COLOR",
+          "ESP_044431_1565_COLOR",
+          "ESP_043587_1535_COLOR",
+          "ESP_043765_1445_COLOR",
+          "ESP_043697_1475_COLOR"
+        ],
+        [
+          "ESP_044767_1695_COLOR",
+          "ESP_044431_1565_COLOR",
+          "ESP_043587_1535_COLOR",
+          "ESP_043765_1445_COLOR",
+          "ESP_043697_1475_COLOR"
+        ],
+        [
+          "ESP_044767_1695_COLOR",
+          "ESP_044431_1565_COLOR",
+          "ESP_043587_1535_COLOR",
+          "ESP_043765_1445_COLOR",
+          "ESP_043697_1475_COLOR"
+        ],
+        [
+          "ESP_044767_1695_COLOR",
+          "ESP_044431_1565_COLOR",
+          "ESP_043587_1535_COLOR",
+          "ESP_043765_1445_COLOR",
+          "ESP_043697_1475_COLOR"
+        ],
+        [
+          "ESP_044767_1695_COLOR",
+          "ESP_044431_1565_COLOR",
+          "ESP_043587_1535_COLOR",
+          "ESP_043765_1445_COLOR",
+          "ESP_043697_1475_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044767_1695_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044503_1610_COLOR",
+            "ESP_043587_1535_COLOR",
+            "ESP_044431_1565_COLOR",
+            "ESP_044110_1565_COLOR",
+            "ESP_043632_1675_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044431_1565_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043587_1535_COLOR",
+            "ESP_044110_1565_COLOR",
+            "ESP_044503_1610_COLOR",
+            "ESP_044767_1695_COLOR",
+            "ESP_043765_1445_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043587_1535_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044110_1565_COLOR",
+            "ESP_044431_1565_COLOR",
+            "ESP_044503_1610_COLOR",
+            "ESP_043697_1475_COLOR",
+            "ESP_044767_1695_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043765_1445_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044376_1610_COLOR",
+            "ESP_044431_1565_COLOR",
+            "ESP_044503_1610_COLOR",
+            "ESP_044701_1465_COLOR",
+            "ESP_043743_1620_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043697_1475_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043587_1535_COLOR",
+            "ESP_043647_1600_COLOR",
+            "ESP_044503_1610_COLOR",
+            "ESP_044431_1565_COLOR",
+            "ESP_044767_1695_COLOR"
+          ],
+          "is_reciprocal": true
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s014",
+      "anchor_product_id": "ESP_043738_2570_RED",
+      "category": "fan_shaped_deposit",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.2,
+      "reciprocal_pairs": 1,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_043843_2570_RED ESP_043896_2565_RED ESP_043962_2565_RED ESP_044081_2580_RED ESP_044334_2305_RED",
+      "runs": [
+        [
+          "ESP_043843_2570_RED",
+          "ESP_043896_2565_RED",
+          "ESP_043962_2565_RED",
+          "ESP_044081_2580_RED",
+          "ESP_044334_2305_RED"
+        ],
+        [
+          "ESP_043843_2570_RED",
+          "ESP_043896_2565_RED",
+          "ESP_043962_2565_RED",
+          "ESP_044081_2580_RED",
+          "ESP_044334_2305_RED"
+        ],
+        [
+          "ESP_043843_2570_RED",
+          "ESP_043896_2565_RED",
+          "ESP_043962_2565_RED",
+          "ESP_044081_2580_RED",
+          "ESP_044334_2305_RED"
+        ],
+        [
+          "ESP_043843_2570_RED",
+          "ESP_043896_2565_RED",
+          "ESP_043962_2565_RED",
+          "ESP_044081_2580_RED",
+          "ESP_044334_2305_RED"
+        ],
+        [
+          "ESP_043843_2570_RED",
+          "ESP_043896_2565_RED",
+          "ESP_043962_2565_RED",
+          "ESP_044081_2580_RED",
+          "ESP_044334_2305_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_043843_2570_RED",
+          "reverse_similar_ids": [
+            "ESP_043896_2565_RED",
+            "ESP_043962_2565_RED",
+            "ESP_043738_2570_RED",
+            "ESP_044081_2580_RED",
+            "ESP_044133_2570_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043896_2565_RED",
+          "reverse_similar_ids": [
+            "ESP_043962_2565_RED",
+            "ESP_043843_2570_RED",
+            "ESP_044806_2565_RED",
+            "ESP_043751_2565_RED",
+            "ESP_044081_2580_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043962_2565_RED",
+          "reverse_similar_ids": [
+            "ESP_043896_2565_RED",
+            "ESP_044806_2565_RED",
+            "ESP_043843_2570_RED",
+            "ESP_044081_2580_RED",
+            "ESP_043751_2565_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044081_2580_RED",
+          "reverse_similar_ids": [
+            "ESP_043962_2565_RED",
+            "ESP_044334_2305_RED",
+            "ESP_043896_2565_RED",
+            "ESP_044806_2565_RED",
+            "ESP_044804_2605_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044334_2305_RED",
+          "reverse_similar_ids": [
+            "ESP_044804_2605_RED",
+            "ESP_044081_2580_RED",
+            "ESP_044218_2580_RED",
+            "ESP_043688_2245_RED",
+            "ESP_044903_2025_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s015",
+      "anchor_product_id": "ESP_043615_1425_RED",
+      "category": "eroded_crater_wall",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.4,
+      "reciprocal_pairs": 2,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_043861_1605_RED ESP_044843_1445_RED ESP_044211_1410_RED ESP_044825_1630_RED ESP_043967_1475_RED",
+      "runs": [
+        [
+          "ESP_043861_1605_RED",
+          "ESP_044843_1445_RED",
+          "ESP_044211_1410_RED",
+          "ESP_044825_1630_RED",
+          "ESP_043967_1475_RED"
+        ],
+        [
+          "ESP_043861_1605_RED",
+          "ESP_044843_1445_RED",
+          "ESP_044211_1410_RED",
+          "ESP_044825_1630_RED",
+          "ESP_043967_1475_RED"
+        ],
+        [
+          "ESP_043861_1605_RED",
+          "ESP_044843_1445_RED",
+          "ESP_044211_1410_RED",
+          "ESP_044825_1630_RED",
+          "ESP_043967_1475_RED"
+        ],
+        [
+          "ESP_043861_1605_RED",
+          "ESP_044843_1445_RED",
+          "ESP_044211_1410_RED",
+          "ESP_044825_1630_RED",
+          "ESP_043967_1475_RED"
+        ],
+        [
+          "ESP_043861_1605_RED",
+          "ESP_044843_1445_RED",
+          "ESP_044211_1410_RED",
+          "ESP_044825_1630_RED",
+          "ESP_043967_1475_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_043861_1605_RED",
+          "reverse_similar_ids": [
+            "ESP_044349_1605_RED",
+            "ESP_043602_1410_RED",
+            "ESP_044315_1800_RED",
+            "ESP_044377_1650_RED",
+            "ESP_043832_2000_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044843_1445_RED",
+          "reverse_similar_ids": [
+            "ESP_044244_2155_RED",
+            "ESP_043888_2155_RED",
+            "ESP_043615_1425_RED",
+            "ESP_044033_2155_RED",
+            "ESP_043909_1400_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044211_1410_RED",
+          "reverse_similar_ids": [
+            "ESP_043967_1475_RED",
+            "ESP_044877_1475_RED",
+            "ESP_043615_1425_RED",
+            "ESP_043909_1400_RED",
+            "ESP_044868_1415_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044825_1630_RED",
+          "reverse_similar_ids": [
+            "ESP_044377_1650_RED",
+            "ESP_043706_1455_RED",
+            "ESP_044826_1690_RED",
+            "ESP_044751_2050_RED",
+            "ESP_043962_1755_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043967_1475_RED",
+          "reverse_similar_ids": [
+            "ESP_044877_1475_RED",
+            "ESP_044772_1505_RED",
+            "ESP_044165_1610_RED",
+            "ESP_043686_1560_RED",
+            "ESP_044729_1600_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s016",
+      "anchor_product_id": "ESP_044139_1800_COLOR",
+      "category": "dark_spots",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.2,
+      "reciprocal_pairs": 1,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_043587_1535_COLOR ESP_044767_1695_COLOR ESP_044518_1670_COLOR ESP_044110_1565_COLOR ESP_043697_1475_COLOR",
+      "runs": [
+        [
+          "ESP_043587_1535_COLOR",
+          "ESP_044767_1695_COLOR",
+          "ESP_044518_1670_COLOR",
+          "ESP_044110_1565_COLOR",
+          "ESP_043697_1475_COLOR"
+        ],
+        [
+          "ESP_043587_1535_COLOR",
+          "ESP_044767_1695_COLOR",
+          "ESP_044518_1670_COLOR",
+          "ESP_044110_1565_COLOR",
+          "ESP_043697_1475_COLOR"
+        ],
+        [
+          "ESP_043587_1535_COLOR",
+          "ESP_044767_1695_COLOR",
+          "ESP_044518_1670_COLOR",
+          "ESP_044110_1565_COLOR",
+          "ESP_043697_1475_COLOR"
+        ],
+        [
+          "ESP_043587_1535_COLOR",
+          "ESP_044767_1695_COLOR",
+          "ESP_044518_1670_COLOR",
+          "ESP_044110_1565_COLOR",
+          "ESP_043697_1475_COLOR"
+        ],
+        [
+          "ESP_043587_1535_COLOR",
+          "ESP_044767_1695_COLOR",
+          "ESP_044518_1670_COLOR",
+          "ESP_044110_1565_COLOR",
+          "ESP_043697_1475_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_043587_1535_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044110_1565_COLOR",
+            "ESP_044431_1565_COLOR",
+            "ESP_044503_1610_COLOR",
+            "ESP_043697_1475_COLOR",
+            "ESP_044767_1695_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044767_1695_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044503_1610_COLOR",
+            "ESP_043587_1535_COLOR",
+            "ESP_044431_1565_COLOR",
+            "ESP_044110_1565_COLOR",
+            "ESP_043632_1675_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044518_1670_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043587_1535_COLOR",
+            "ESP_044330_1685_COLOR",
+            "ESP_043647_1600_COLOR",
+            "ESP_043946_1415_COLOR",
+            "ESP_044909_1450_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044110_1565_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043587_1535_COLOR",
+            "ESP_044431_1565_COLOR",
+            "ESP_044767_1695_COLOR",
+            "ESP_044721_1535_COLOR",
+            "ESP_044139_1800_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043697_1475_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043587_1535_COLOR",
+            "ESP_043647_1600_COLOR",
+            "ESP_044503_1610_COLOR",
+            "ESP_044431_1565_COLOR",
+            "ESP_044767_1695_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s017",
+      "anchor_product_id": "ESP_044710_2410_COLOR",
+      "category": "unusual_color_variation",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.2,
+      "reciprocal_pairs": 1,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044122_2335_COLOR ESP_044015_2395_COLOR ESP_044319_1825_COLOR ESP_044123_2355_COLOR ESP_044246_1690_COLOR",
+      "runs": [
+        [
+          "ESP_044122_2335_COLOR",
+          "ESP_044015_2395_COLOR",
+          "ESP_044319_1825_COLOR",
+          "ESP_044123_2355_COLOR",
+          "ESP_044246_1690_COLOR"
+        ],
+        [
+          "ESP_044122_2335_COLOR",
+          "ESP_044015_2395_COLOR",
+          "ESP_044319_1825_COLOR",
+          "ESP_044123_2355_COLOR",
+          "ESP_044246_1690_COLOR"
+        ],
+        [
+          "ESP_044122_2335_COLOR",
+          "ESP_044015_2395_COLOR",
+          "ESP_044319_1825_COLOR",
+          "ESP_044123_2355_COLOR",
+          "ESP_044246_1690_COLOR"
+        ],
+        [
+          "ESP_044122_2335_COLOR",
+          "ESP_044015_2395_COLOR",
+          "ESP_044319_1825_COLOR",
+          "ESP_044123_2355_COLOR",
+          "ESP_044246_1690_COLOR"
+        ],
+        [
+          "ESP_044122_2335_COLOR",
+          "ESP_044015_2395_COLOR",
+          "ESP_044319_1825_COLOR",
+          "ESP_044123_2355_COLOR",
+          "ESP_044246_1690_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044122_2335_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044123_2355_COLOR",
+            "ESP_044259_1785_COLOR",
+            "ESP_044873_1990_COLOR",
+            "ESP_044319_1825_COLOR",
+            "ESP_044710_2410_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044015_2395_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044506_2245_COLOR",
+            "ESP_044852_2285_COLOR",
+            "ESP_044122_2335_COLOR",
+            "ESP_043792_1675_COLOR",
+            "ESP_043771_2225_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044319_1825_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044873_1990_COLOR",
+            "ESP_044889_2200_COLOR",
+            "ESP_043925_2310_COLOR",
+            "ESP_044665_2240_COLOR",
+            "ESP_044890_1980_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044123_2355_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044122_2335_COLOR",
+            "ESP_044351_1665_COLOR",
+            "ESP_044873_1990_COLOR",
+            "ESP_044259_1785_COLOR",
+            "ESP_044187_1750_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044246_1690_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044889_2200_COLOR",
+            "ESP_044123_2355_COLOR",
+            "ESP_044504_2095_COLOR",
+            "ESP_044873_1990_COLOR",
+            "ESP_044840_1620_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s018",
+      "anchor_product_id": "ESP_044776_2035_RED",
+      "category": "steep_scarp",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.2,
+      "reciprocal_pairs": 1,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044513_1500_RED ESP_044751_2050_RED ESP_044683_1940_RED ESP_044122_2335_RED ESP_044707_2285_RED",
+      "runs": [
+        [
+          "ESP_044513_1500_RED",
+          "ESP_044751_2050_RED",
+          "ESP_044683_1940_RED",
+          "ESP_044122_2335_RED",
+          "ESP_044707_2285_RED"
+        ],
+        [
+          "ESP_044513_1500_RED",
+          "ESP_044751_2050_RED",
+          "ESP_044683_1940_RED",
+          "ESP_044122_2335_RED",
+          "ESP_044707_2285_RED"
+        ],
+        [
+          "ESP_044513_1500_RED",
+          "ESP_044751_2050_RED",
+          "ESP_044683_1940_RED",
+          "ESP_044122_2335_RED",
+          "ESP_044707_2285_RED"
+        ],
+        [
+          "ESP_044513_1500_RED",
+          "ESP_044751_2050_RED",
+          "ESP_044683_1940_RED",
+          "ESP_044122_2335_RED",
+          "ESP_044707_2285_RED"
+        ],
+        [
+          "ESP_044513_1500_RED",
+          "ESP_044751_2050_RED",
+          "ESP_044683_1940_RED",
+          "ESP_044122_2335_RED",
+          "ESP_044707_2285_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044513_1500_RED",
+          "reverse_similar_ids": [
+            "ESP_044776_2035_RED",
+            "ESP_044349_1605_RED",
+            "ESP_044751_2050_RED",
+            "ESP_044683_1940_RED",
+            "ESP_044377_1650_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044751_2050_RED",
+          "reverse_similar_ids": [
+            "ESP_043706_1455_RED",
+            "ESP_043598_1880_RED",
+            "ESP_043968_1650_RED",
+            "ESP_043603_2045_RED",
+            "ESP_044683_1940_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044683_1940_RED",
+          "reverse_similar_ids": [
+            "ESP_043721_2035_RED",
+            "ESP_043968_1650_RED",
+            "ESP_043603_2045_RED",
+            "ESP_044003_2085_RED",
+            "ESP_044235_2085_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044122_2335_RED",
+          "reverse_similar_ids": [
+            "ESP_044205_2225_RED",
+            "ESP_043652_1670_RED",
+            "ESP_044707_2285_RED",
+            "ESP_044363_2175_RED",
+            "ESP_044751_2050_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044707_2285_RED",
+          "reverse_similar_ids": [
+            "ESP_043771_2225_RED",
+            "ESP_044122_2335_RED",
+            "ESP_043705_2225_RED",
+            "ESP_044659_2080_RED",
+            "ESP_044751_2050_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s019",
+      "anchor_product_id": "ESP_044186_1890_RED",
+      "category": "isolated_mound_or_crater",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.6,
+      "reciprocal_pairs": 3,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044737_1625_RED ESP_044076_2015_RED ESP_044921_2090_RED ESP_043588_2015_RED ESP_044394_1625_RED",
+      "runs": [
+        [
+          "ESP_044737_1625_RED",
+          "ESP_044076_2015_RED",
+          "ESP_044921_2090_RED",
+          "ESP_043588_2015_RED",
+          "ESP_044394_1625_RED"
+        ],
+        [
+          "ESP_044737_1625_RED",
+          "ESP_044076_2015_RED",
+          "ESP_044921_2090_RED",
+          "ESP_043588_2015_RED",
+          "ESP_044394_1625_RED"
+        ],
+        [
+          "ESP_044737_1625_RED",
+          "ESP_044076_2015_RED",
+          "ESP_044921_2090_RED",
+          "ESP_043588_2015_RED",
+          "ESP_044394_1625_RED"
+        ],
+        [
+          "ESP_044737_1625_RED",
+          "ESP_044076_2015_RED",
+          "ESP_044921_2090_RED",
+          "ESP_043588_2015_RED",
+          "ESP_044394_1625_RED"
+        ],
+        [
+          "ESP_044737_1625_RED",
+          "ESP_044076_2015_RED",
+          "ESP_044921_2090_RED",
+          "ESP_043588_2015_RED",
+          "ESP_044394_1625_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044737_1625_RED",
+          "reverse_similar_ids": [
+            "ESP_044394_1625_RED",
+            "ESP_043789_1530_RED",
+            "ESP_044693_1920_RED",
+            "ESP_044213_1430_RED",
+            "ESP_044165_1610_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044076_2015_RED",
+          "reverse_similar_ids": [
+            "ESP_043588_2015_RED",
+            "ESP_044186_1890_RED",
+            "ESP_044670_2280_RED",
+            "ESP_044693_1920_RED",
+            "ESP_044737_1625_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044921_2090_RED",
+          "reverse_similar_ids": [
+            "ESP_043697_1885_RED",
+            "ESP_044186_1890_RED",
+            "ESP_044304_1840_RED",
+            "ESP_044737_1625_RED",
+            "ESP_044076_2015_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043588_2015_RED",
+          "reverse_similar_ids": [
+            "ESP_044076_2015_RED",
+            "ESP_044186_1890_RED",
+            "ESP_044670_2280_RED",
+            "ESP_043632_1675_RED",
+            "ESP_043763_1320_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044394_1625_RED",
+          "reverse_similar_ids": [
+            "ESP_044737_1625_RED",
+            "ESP_044693_1920_RED",
+            "ESP_044806_1895_RED",
+            "ESP_043789_1530_RED",
+            "ESP_043685_1895_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s020",
+      "anchor_product_id": "ESP_044734_2315_COLOR",
+      "category": "circular_structure",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.0,
+      "reciprocal_pairs": 0,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044769_2235_COLOR ESP_043974_2090_COLOR ESP_044233_1750_COLOR ESP_044908_1550_COLOR ESP_044840_2360_COLOR",
+      "runs": [
+        [
+          "ESP_044769_2235_COLOR",
+          "ESP_043974_2090_COLOR",
+          "ESP_044233_1750_COLOR",
+          "ESP_044908_1550_COLOR",
+          "ESP_044840_2360_COLOR"
+        ],
+        [
+          "ESP_044769_2235_COLOR",
+          "ESP_043974_2090_COLOR",
+          "ESP_044233_1750_COLOR",
+          "ESP_044908_1550_COLOR",
+          "ESP_044840_2360_COLOR"
+        ],
+        [
+          "ESP_044769_2235_COLOR",
+          "ESP_043974_2090_COLOR",
+          "ESP_044233_1750_COLOR",
+          "ESP_044908_1550_COLOR",
+          "ESP_044840_2360_COLOR"
+        ],
+        [
+          "ESP_044769_2235_COLOR",
+          "ESP_043974_2090_COLOR",
+          "ESP_044233_1750_COLOR",
+          "ESP_044908_1550_COLOR",
+          "ESP_044840_2360_COLOR"
+        ],
+        [
+          "ESP_044769_2235_COLOR",
+          "ESP_043974_2090_COLOR",
+          "ESP_044233_1750_COLOR",
+          "ESP_044908_1550_COLOR",
+          "ESP_044840_2360_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044769_2235_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044233_1750_COLOR",
+            "ESP_043662_2235_COLOR",
+            "ESP_043824_2180_COLOR",
+            "ESP_044836_2175_COLOR",
+            "ESP_043792_1675_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043974_2090_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044691_1860_COLOR",
+            "ESP_043768_2185_COLOR",
+            "ESP_043920_2270_COLOR",
+            "ESP_043824_2180_COLOR",
+            "ESP_044332_1915_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044233_1750_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044187_1750_COLOR",
+            "ESP_044764_1505_COLOR",
+            "ESP_044398_1750_COLOR",
+            "ESP_043662_2235_COLOR",
+            "ESP_044754_1415_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044908_1550_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044421_1610_COLOR",
+            "ESP_044909_1450_COLOR",
+            "ESP_043594_1420_COLOR",
+            "ESP_043714_2130_COLOR",
+            "ESP_044764_1505_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044840_2360_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043920_2270_COLOR",
+            "ESP_044312_2225_COLOR",
+            "ESP_044498_2305_COLOR",
+            "ESP_044103_2315_COLOR",
+            "ESP_043810_2050_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s021",
+      "anchor_product_id": "ESP_044228_1440_RED",
+      "category": "dunes_or_valley",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.4,
+      "reciprocal_pairs": 2,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044073_1655_RED ESP_044218_1655_RED ESP_043999_1320_RED ESP_044659_2080_RED ESP_044189_2310_RED",
+      "runs": [
+        [
+          "ESP_044073_1655_RED",
+          "ESP_044218_1655_RED",
+          "ESP_043999_1320_RED",
+          "ESP_044659_2080_RED",
+          "ESP_044189_2310_RED"
+        ],
+        [
+          "ESP_044073_1655_RED",
+          "ESP_044218_1655_RED",
+          "ESP_043999_1320_RED",
+          "ESP_044659_2080_RED",
+          "ESP_044189_2310_RED"
+        ],
+        [
+          "ESP_044073_1655_RED",
+          "ESP_044218_1655_RED",
+          "ESP_043999_1320_RED",
+          "ESP_044659_2080_RED",
+          "ESP_044189_2310_RED"
+        ],
+        [
+          "ESP_044073_1655_RED",
+          "ESP_044218_1655_RED",
+          "ESP_043999_1320_RED",
+          "ESP_044659_2080_RED",
+          "ESP_044189_2310_RED"
+        ],
+        [
+          "ESP_044073_1655_RED",
+          "ESP_044218_1655_RED",
+          "ESP_043999_1320_RED",
+          "ESP_044659_2080_RED",
+          "ESP_044189_2310_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044073_1655_RED",
+          "reverse_similar_ids": [
+            "ESP_044218_1655_RED",
+            "ESP_043598_1880_RED",
+            "ESP_044377_1650_RED",
+            "ESP_044838_1790_RED",
+            "ESP_044865_1650_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044218_1655_RED",
+          "reverse_similar_ids": [
+            "ESP_044073_1655_RED",
+            "ESP_043598_1880_RED",
+            "ESP_044228_1440_RED",
+            "ESP_044808_1565_RED",
+            "ESP_043956_1755_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043999_1320_RED",
+          "reverse_similar_ids": [
+            "ESP_044228_1440_RED",
+            "ESP_044852_2285_RED",
+            "ESP_043810_2050_RED",
+            "ESP_044517_1990_RED",
+            "ESP_044258_1920_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044659_2080_RED",
+          "reverse_similar_ids": [
+            "ESP_043810_2050_RED",
+            "ESP_043957_1810_RED",
+            "ESP_044771_2105_RED",
+            "ESP_044189_2310_RED",
+            "ESP_044171_2130_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044189_2310_RED",
+          "reverse_similar_ids": [
+            "ESP_043810_2050_RED",
+            "ESP_044268_2310_RED",
+            "ESP_044760_2040_RED",
+            "ESP_044659_2080_RED",
+            "ESP_043626_1685_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s022",
+      "anchor_product_id": "ESP_044794_2620_COLOR",
+      "category": "dunes_or_colored_terrain",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.0,
+      "reciprocal_pairs": 0,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044798_1880_COLOR ESP_044007_2150_COLOR ESP_044741_1550_COLOR ESP_043792_1675_COLOR ESP_044090_2360_COLOR",
+      "runs": [
+        [
+          "ESP_044798_1880_COLOR",
+          "ESP_044007_2150_COLOR",
+          "ESP_044741_1550_COLOR",
+          "ESP_043792_1675_COLOR",
+          "ESP_044090_2360_COLOR"
+        ],
+        [
+          "ESP_044798_1880_COLOR",
+          "ESP_044007_2150_COLOR",
+          "ESP_044741_1550_COLOR",
+          "ESP_043792_1675_COLOR",
+          "ESP_044090_2360_COLOR"
+        ],
+        [
+          "ESP_044798_1880_COLOR",
+          "ESP_044007_2150_COLOR",
+          "ESP_044741_1550_COLOR",
+          "ESP_043792_1675_COLOR",
+          "ESP_044090_2360_COLOR"
+        ],
+        [
+          "ESP_044798_1880_COLOR",
+          "ESP_044007_2150_COLOR",
+          "ESP_044741_1550_COLOR",
+          "ESP_043792_1675_COLOR",
+          "ESP_044090_2360_COLOR"
+        ],
+        [
+          "ESP_044798_1880_COLOR",
+          "ESP_044007_2150_COLOR",
+          "ESP_044741_1550_COLOR",
+          "ESP_043792_1675_COLOR",
+          "ESP_044090_2360_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044798_1880_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043598_1880_COLOR",
+            "ESP_044377_1650_COLOR",
+            "ESP_044156_1560_COLOR",
+            "ESP_044734_1755_COLOR",
+            "ESP_044826_1690_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044007_2150_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043967_2155_COLOR",
+            "ESP_044152_2120_COLOR",
+            "ESP_044123_2355_COLOR",
+            "ESP_044073_2075_COLOR",
+            "ESP_044881_1425_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044741_1550_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043963_1550_COLOR",
+            "ESP_043771_2225_COLOR",
+            "ESP_043837_2285_COLOR",
+            "ESP_043858_1485_COLOR",
+            "ESP_044808_1565_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043792_1675_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043885_1665_COLOR",
+            "ESP_044377_1650_COLOR",
+            "ESP_043669_1935_COLOR",
+            "ESP_043837_2285_COLOR",
+            "ESP_043662_2235_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044090_2360_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044123_2355_COLOR",
+            "ESP_044427_2295_COLOR",
+            "ESP_044152_2120_COLOR",
+            "ESP_043994_2225_COLOR",
+            "ESP_044073_2075_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s023",
+      "anchor_product_id": "ESP_044741_1550_COLOR",
+      "category": "bright_layered_terrain",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.2,
+      "reciprocal_pairs": 1,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_043963_1550_COLOR ESP_043771_2225_COLOR ESP_043837_2285_COLOR ESP_043858_1485_COLOR ESP_044808_1565_COLOR",
+      "runs": [
+        [
+          "ESP_043963_1550_COLOR",
+          "ESP_043771_2225_COLOR",
+          "ESP_043837_2285_COLOR",
+          "ESP_043858_1485_COLOR",
+          "ESP_044808_1565_COLOR"
+        ],
+        [
+          "ESP_043963_1550_COLOR",
+          "ESP_043771_2225_COLOR",
+          "ESP_043837_2285_COLOR",
+          "ESP_043858_1485_COLOR",
+          "ESP_044808_1565_COLOR"
+        ],
+        [
+          "ESP_043963_1550_COLOR",
+          "ESP_043771_2225_COLOR",
+          "ESP_043837_2285_COLOR",
+          "ESP_043858_1485_COLOR",
+          "ESP_044808_1565_COLOR"
+        ],
+        [
+          "ESP_043963_1550_COLOR",
+          "ESP_043771_2225_COLOR",
+          "ESP_043837_2285_COLOR",
+          "ESP_043858_1485_COLOR",
+          "ESP_044808_1565_COLOR"
+        ],
+        [
+          "ESP_043963_1550_COLOR",
+          "ESP_043771_2225_COLOR",
+          "ESP_043837_2285_COLOR",
+          "ESP_043858_1485_COLOR",
+          "ESP_044808_1565_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_043963_1550_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044741_1550_COLOR",
+            "ESP_043858_1485_COLOR",
+            "ESP_043771_2225_COLOR",
+            "ESP_044808_1565_COLOR",
+            "ESP_043837_2285_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043771_2225_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043837_2285_COLOR",
+            "ESP_044677_2310_COLOR",
+            "ESP_044808_1565_COLOR",
+            "ESP_044322_2215_COLOR",
+            "ESP_044139_1800_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043837_2285_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043771_2225_COLOR",
+            "ESP_044044_2160_COLOR",
+            "ESP_044139_1800_COLOR",
+            "ESP_043564_2305_COLOR",
+            "ESP_043792_1675_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043858_1485_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044503_1610_COLOR",
+            "ESP_043587_1535_COLOR",
+            "ESP_044342_1500_COLOR",
+            "ESP_043697_1475_COLOR",
+            "ESP_044431_1565_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044808_1565_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043587_1535_COLOR",
+            "ESP_044413_1550_COLOR",
+            "ESP_044302_1885_COLOR",
+            "ESP_044139_1800_COLOR",
+            "ESP_044518_1670_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s024",
+      "anchor_product_id": "ESP_044882_2650_RED",
+      "category": "dark_slope_streaks",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.0,
+      "reciprocal_pairs": 0,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044667_2610_RED ESP_044170_1790_COLOR ESP_044295_1785_COLOR ESP_044743_1885_COLOR ESP_044735_2050_COLOR",
+      "runs": [
+        [
+          "ESP_044667_2610_RED",
+          "ESP_044170_1790_COLOR",
+          "ESP_044295_1785_COLOR",
+          "ESP_044743_1885_COLOR",
+          "ESP_044735_2050_COLOR"
+        ],
+        [
+          "ESP_044667_2610_RED",
+          "ESP_044170_1790_COLOR",
+          "ESP_044295_1785_COLOR",
+          "ESP_044743_1885_COLOR",
+          "ESP_044735_2050_COLOR"
+        ],
+        [
+          "ESP_044667_2610_RED",
+          "ESP_044170_1790_COLOR",
+          "ESP_044295_1785_COLOR",
+          "ESP_044743_1885_COLOR",
+          "ESP_044735_2050_COLOR"
+        ],
+        [
+          "ESP_044667_2610_RED",
+          "ESP_044170_1790_COLOR",
+          "ESP_044295_1785_COLOR",
+          "ESP_044743_1885_COLOR",
+          "ESP_044735_2050_COLOR"
+        ],
+        [
+          "ESP_044667_2610_RED",
+          "ESP_044170_1790_COLOR",
+          "ESP_044295_1785_COLOR",
+          "ESP_044743_1885_COLOR",
+          "ESP_044735_2050_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044667_2610_RED",
+          "reverse_similar_ids": [
+            "ESP_044861_2755_RED",
+            "ESP_044706_2670_RED",
+            "ESP_044796_2610_RED",
+            "ESP_044925_2625_RED",
+            "ESP_044845_2630_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044170_1790_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043669_1935_COLOR",
+            "ESP_043628_2115_COLOR",
+            "ESP_043598_1880_COLOR",
+            "ESP_043792_1675_COLOR",
+            "ESP_044377_1650_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044295_1785_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044902_1575_COLOR",
+            "ESP_044743_1885_COLOR",
+            "ESP_044160_1705_COLOR",
+            "ESP_044735_2050_COLOR",
+            "ESP_044141_1730_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044743_1885_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044160_1705_COLOR",
+            "ESP_044902_1575_COLOR",
+            "ESP_043577_1915_COLOR",
+            "ESP_044170_1790_COLOR",
+            "ESP_044295_1785_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044735_2050_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044295_1785_COLOR",
+            "ESP_043704_2230_COLOR",
+            "ESP_044027_1480_COLOR",
+            "ESP_043706_1455_COLOR",
+            "ESP_043577_1915_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s025",
+      "anchor_product_id": "ESP_044872_2655_COLOR",
+      "category": "polygonal_surface",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.4,
+      "reciprocal_pairs": 2,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044728_2655_COLOR ESP_044329_2685_COLOR ESP_044799_2540_RED ESP_044775_2605_RED ESP_044684_2615_RED",
+      "runs": [
+        [
+          "ESP_044728_2655_COLOR",
+          "ESP_044329_2685_COLOR",
+          "ESP_044799_2540_RED",
+          "ESP_044775_2605_RED",
+          "ESP_044684_2615_RED"
+        ],
+        [
+          "ESP_044728_2655_COLOR",
+          "ESP_044329_2685_COLOR",
+          "ESP_044799_2540_RED",
+          "ESP_044775_2605_RED",
+          "ESP_044684_2615_RED"
+        ],
+        [
+          "ESP_044728_2655_COLOR",
+          "ESP_044329_2685_COLOR",
+          "ESP_044799_2540_RED",
+          "ESP_044775_2605_RED",
+          "ESP_044684_2615_RED"
+        ],
+        [
+          "ESP_044728_2655_COLOR",
+          "ESP_044329_2685_COLOR",
+          "ESP_044799_2540_RED",
+          "ESP_044775_2605_RED",
+          "ESP_044684_2615_RED"
+        ],
+        [
+          "ESP_044728_2655_COLOR",
+          "ESP_044329_2685_COLOR",
+          "ESP_044799_2540_RED",
+          "ESP_044775_2605_RED",
+          "ESP_044684_2615_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044728_2655_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044872_2655_COLOR",
+            "ESP_044775_2605_RED",
+            "ESP_044329_2685_COLOR",
+            "ESP_044799_2540_RED",
+            "ESP_044684_2615_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044329_2685_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043712_2220_COLOR",
+            "ESP_043983_2275_COLOR",
+            "ESP_044863_2470_COLOR",
+            "ESP_044872_2655_COLOR",
+            "ESP_044854_1595_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044799_2540_RED",
+          "reverse_similar_ids": [
+            "ESP_044759_2550_RED",
+            "ESP_044390_2555_RED",
+            "ESP_044775_2605_RED",
+            "ESP_044786_2555_RED",
+            "ESP_043638_2550_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044775_2605_RED",
+          "reverse_similar_ids": [
+            "ESP_044799_2540_RED",
+            "ESP_044759_2550_RED",
+            "ESP_043654_2605_RED",
+            "ESP_044917_2575_RED",
+            "ESP_044684_2615_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044684_2615_RED",
+          "reverse_similar_ids": [
+            "ESP_043774_2615_RED",
+            "ESP_044799_2540_RED",
+            "ESP_044759_2550_RED",
+            "ESP_044804_2605_RED",
+            "ESP_044775_2605_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s026",
+      "anchor_product_id": "ESP_043677_2300_COLOR",
+      "category": "sedimentary_or_color_variation",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.0,
+      "reciprocal_pairs": 0,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044015_2395_COLOR ESP_044122_2335_COLOR ESP_044506_2245_COLOR ESP_044505_1470_COLOR ESP_043981_1625_COLOR",
+      "runs": [
+        [
+          "ESP_044015_2395_COLOR",
+          "ESP_044122_2335_COLOR",
+          "ESP_044506_2245_COLOR",
+          "ESP_044505_1470_COLOR",
+          "ESP_043981_1625_COLOR"
+        ],
+        [
+          "ESP_044015_2395_COLOR",
+          "ESP_044122_2335_COLOR",
+          "ESP_044506_2245_COLOR",
+          "ESP_044505_1470_COLOR",
+          "ESP_043981_1625_COLOR"
+        ],
+        [
+          "ESP_044015_2395_COLOR",
+          "ESP_044122_2335_COLOR",
+          "ESP_044506_2245_COLOR",
+          "ESP_044505_1470_COLOR",
+          "ESP_043981_1625_COLOR"
+        ],
+        [
+          "ESP_044015_2395_COLOR",
+          "ESP_044122_2335_COLOR",
+          "ESP_044506_2245_COLOR",
+          "ESP_044505_1470_COLOR",
+          "ESP_043981_1625_COLOR"
+        ],
+        [
+          "ESP_044015_2395_COLOR",
+          "ESP_044122_2335_COLOR",
+          "ESP_044506_2245_COLOR",
+          "ESP_044505_1470_COLOR",
+          "ESP_043981_1625_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044015_2395_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044506_2245_COLOR",
+            "ESP_044852_2285_COLOR",
+            "ESP_044122_2335_COLOR",
+            "ESP_043792_1675_COLOR",
+            "ESP_043771_2225_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044122_2335_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044123_2355_COLOR",
+            "ESP_044259_1785_COLOR",
+            "ESP_044873_1990_COLOR",
+            "ESP_044319_1825_COLOR",
+            "ESP_044710_2410_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044506_2245_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043594_1980_COLOR",
+            "ESP_044015_2395_COLOR",
+            "ESP_044507_2215_COLOR",
+            "ESP_043823_2165_COLOR",
+            "ESP_044919_1740_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044505_1470_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044015_2395_COLOR",
+            "ESP_044801_2360_COLOR",
+            "ESP_044122_2335_COLOR",
+            "ESP_044665_2240_COLOR",
+            "ESP_044710_2410_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043981_1625_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044167_1725_COLOR",
+            "ESP_043577_1915_COLOR",
+            "ESP_044812_1645_COLOR",
+            "ESP_044756_2300_COLOR",
+            "ESP_044709_1275_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s027",
+      "anchor_product_id": "ESP_044734_1755_COLOR",
+      "category": "layered_or_scarp",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.4,
+      "reciprocal_pairs": 2,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044048_1740_COLOR ESP_044798_1880_COLOR ESP_044741_1550_COLOR ESP_044881_1425_COLOR ESP_043792_1675_COLOR",
+      "runs": [
+        [
+          "ESP_044048_1740_COLOR",
+          "ESP_044798_1880_COLOR",
+          "ESP_044741_1550_COLOR",
+          "ESP_044881_1425_COLOR",
+          "ESP_043792_1675_COLOR"
+        ],
+        [
+          "ESP_044048_1740_COLOR",
+          "ESP_044798_1880_COLOR",
+          "ESP_044741_1550_COLOR",
+          "ESP_044881_1425_COLOR",
+          "ESP_043792_1675_COLOR"
+        ],
+        [
+          "ESP_044048_1740_COLOR",
+          "ESP_044798_1880_COLOR",
+          "ESP_044741_1550_COLOR",
+          "ESP_044881_1425_COLOR",
+          "ESP_043792_1675_COLOR"
+        ],
+        [
+          "ESP_044048_1740_COLOR",
+          "ESP_044798_1880_COLOR",
+          "ESP_044741_1550_COLOR",
+          "ESP_044881_1425_COLOR",
+          "ESP_043792_1675_COLOR"
+        ],
+        [
+          "ESP_044048_1740_COLOR",
+          "ESP_044798_1880_COLOR",
+          "ESP_044741_1550_COLOR",
+          "ESP_044881_1425_COLOR",
+          "ESP_043792_1675_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044048_1740_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044734_1755_COLOR",
+            "ESP_043731_1655_COLOR",
+            "ESP_044139_1800_COLOR",
+            "ESP_044741_1550_COLOR",
+            "ESP_043792_1675_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044798_1880_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043598_1880_COLOR",
+            "ESP_044377_1650_COLOR",
+            "ESP_044156_1560_COLOR",
+            "ESP_044734_1755_COLOR",
+            "ESP_044826_1690_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044741_1550_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043963_1550_COLOR",
+            "ESP_043771_2225_COLOR",
+            "ESP_043837_2285_COLOR",
+            "ESP_043858_1485_COLOR",
+            "ESP_044808_1565_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044881_1425_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044123_2355_COLOR",
+            "ESP_044007_2150_COLOR",
+            "ESP_043967_2155_COLOR",
+            "ESP_044826_1690_COLOR",
+            "ESP_044377_1650_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043792_1675_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043885_1665_COLOR",
+            "ESP_044377_1650_COLOR",
+            "ESP_043669_1935_COLOR",
+            "ESP_043837_2285_COLOR",
+            "ESP_043662_2235_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s028",
+      "anchor_product_id": "ESP_043836_1720_RED",
+      "category": "steep_cliff",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.2,
+      "reciprocal_pairs": 1,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044891_1665_RED ESP_044377_1650_RED ESP_044683_1940_RED ESP_044285_1670_RED ESP_043721_2035_RED",
+      "runs": [
+        [
+          "ESP_044891_1665_RED",
+          "ESP_044377_1650_RED",
+          "ESP_044683_1940_RED",
+          "ESP_044285_1670_RED",
+          "ESP_043721_2035_RED"
+        ],
+        [
+          "ESP_044891_1665_RED",
+          "ESP_044377_1650_RED",
+          "ESP_044683_1940_RED",
+          "ESP_044285_1670_RED",
+          "ESP_043721_2035_RED"
+        ],
+        [
+          "ESP_044891_1665_RED",
+          "ESP_044377_1650_RED",
+          "ESP_044683_1940_RED",
+          "ESP_044285_1670_RED",
+          "ESP_043721_2035_RED"
+        ],
+        [
+          "ESP_044891_1665_RED",
+          "ESP_044377_1650_RED",
+          "ESP_044683_1940_RED",
+          "ESP_044285_1670_RED",
+          "ESP_043721_2035_RED"
+        ],
+        [
+          "ESP_044891_1665_RED",
+          "ESP_044377_1650_RED",
+          "ESP_044683_1940_RED",
+          "ESP_044285_1670_RED",
+          "ESP_043721_2035_RED"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044891_1665_RED",
+          "reverse_similar_ids": [
+            "ESP_043836_1720_RED",
+            "ESP_044286_1720_RED",
+            "ESP_044363_2175_RED",
+            "ESP_044069_1860_RED",
+            "ESP_043652_1670_RED"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044377_1650_RED",
+          "reverse_similar_ids": [
+            "ESP_043968_1650_RED",
+            "ESP_044073_1655_RED",
+            "ESP_044315_1800_RED",
+            "ESP_043598_1880_RED",
+            "ESP_044655_1730_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044683_1940_RED",
+          "reverse_similar_ids": [
+            "ESP_043721_2035_RED",
+            "ESP_043968_1650_RED",
+            "ESP_043603_2045_RED",
+            "ESP_044003_2085_RED",
+            "ESP_044235_2085_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044285_1670_RED",
+          "reverse_similar_ids": [
+            "ESP_044206_1680_RED",
+            "ESP_043573_1685_RED",
+            "ESP_043968_1650_RED",
+            "ESP_044167_1725_RED",
+            "ESP_044905_1665_RED"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043721_2035_RED",
+          "reverse_similar_ids": [
+            "ESP_044683_1940_RED",
+            "ESP_043603_2045_RED",
+            "ESP_043968_1650_RED",
+            "ESP_044171_2130_RED",
+            "ESP_044380_2045_RED"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s029",
+      "anchor_product_id": "ESP_044722_2030_COLOR",
+      "category": "rough_or_parallel_texture",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.0,
+      "reciprocal_pairs": 0,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044183_1495_COLOR ESP_044413_1550_COLOR ESP_043675_1510_COLOR ESP_044342_1500_COLOR ESP_044674_1770_COLOR",
+      "runs": [
+        [
+          "ESP_044183_1495_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043675_1510_COLOR",
+          "ESP_044342_1500_COLOR",
+          "ESP_044674_1770_COLOR"
+        ],
+        [
+          "ESP_044183_1495_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043675_1510_COLOR",
+          "ESP_044342_1500_COLOR",
+          "ESP_044674_1770_COLOR"
+        ],
+        [
+          "ESP_044183_1495_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043675_1510_COLOR",
+          "ESP_044342_1500_COLOR",
+          "ESP_044674_1770_COLOR"
+        ],
+        [
+          "ESP_044183_1495_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043675_1510_COLOR",
+          "ESP_044342_1500_COLOR",
+          "ESP_044674_1770_COLOR"
+        ],
+        [
+          "ESP_044183_1495_COLOR",
+          "ESP_044413_1550_COLOR",
+          "ESP_043675_1510_COLOR",
+          "ESP_044342_1500_COLOR",
+          "ESP_044674_1770_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044183_1495_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043854_1505_COLOR",
+            "ESP_043920_1505_COLOR",
+            "ESP_044342_1500_COLOR",
+            "ESP_043973_1450_COLOR",
+            "ESP_044500_1570_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044413_1550_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044070_1570_COLOR",
+            "ESP_044183_1495_COLOR",
+            "ESP_044342_1500_COLOR",
+            "ESP_044808_1565_COLOR",
+            "ESP_043854_1505_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043675_1510_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044242_1520_COLOR",
+            "ESP_044070_1570_COLOR",
+            "ESP_044701_1465_COLOR",
+            "ESP_044376_1610_COLOR",
+            "ESP_044870_1490_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044342_1500_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043854_1505_COLOR",
+            "ESP_044183_1495_COLOR",
+            "ESP_043946_1415_COLOR",
+            "ESP_044413_1550_COLOR",
+            "ESP_043973_1450_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044674_1770_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043968_1650_COLOR",
+            "ESP_044746_1650_COLOR",
+            "ESP_044119_1685_COLOR",
+            "ESP_044183_1495_COLOR",
+            "ESP_043885_1665_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    },
+    {
+      "anchor_case_id": "s030",
+      "anchor_product_id": "ESP_044908_1550_COLOR",
+      "category": "bright_crater_deposit",
+      "k": 5,
+      "repeated_runs": 5,
+      "self_in_results": false,
+      "self_exclusion_pass": true,
+      "repeated_overlap_at_k": 1.0,
+      "reciprocal_at_k": 0.4,
+      "reciprocal_pairs": 2,
+      "checked_pairs": 5,
+      "first_run_product_ids": "ESP_044421_1610_COLOR ESP_044909_1450_COLOR ESP_043594_1420_COLOR ESP_043714_2130_COLOR ESP_044764_1505_COLOR",
+      "runs": [
+        [
+          "ESP_044421_1610_COLOR",
+          "ESP_044909_1450_COLOR",
+          "ESP_043594_1420_COLOR",
+          "ESP_043714_2130_COLOR",
+          "ESP_044764_1505_COLOR"
+        ],
+        [
+          "ESP_044421_1610_COLOR",
+          "ESP_044909_1450_COLOR",
+          "ESP_043594_1420_COLOR",
+          "ESP_043714_2130_COLOR",
+          "ESP_044764_1505_COLOR"
+        ],
+        [
+          "ESP_044421_1610_COLOR",
+          "ESP_044909_1450_COLOR",
+          "ESP_043594_1420_COLOR",
+          "ESP_043714_2130_COLOR",
+          "ESP_044764_1505_COLOR"
+        ],
+        [
+          "ESP_044421_1610_COLOR",
+          "ESP_044909_1450_COLOR",
+          "ESP_043594_1420_COLOR",
+          "ESP_043714_2130_COLOR",
+          "ESP_044764_1505_COLOR"
+        ],
+        [
+          "ESP_044421_1610_COLOR",
+          "ESP_044909_1450_COLOR",
+          "ESP_043594_1420_COLOR",
+          "ESP_043714_2130_COLOR",
+          "ESP_044764_1505_COLOR"
+        ]
+      ],
+      "reciprocal_details": [
+        {
+          "similar_id": "ESP_044421_1610_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044908_1550_COLOR",
+            "ESP_043714_2130_COLOR",
+            "ESP_044909_1450_COLOR",
+            "ESP_043594_1420_COLOR",
+            "ESP_044764_1505_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_044909_1450_COLOR",
+          "reverse_similar_ids": [
+            "ESP_043714_2130_COLOR",
+            "ESP_044518_1670_COLOR",
+            "ESP_043946_1415_COLOR",
+            "ESP_044139_1800_COLOR",
+            "ESP_044377_1650_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_043594_1420_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044909_1450_COLOR",
+            "ESP_044139_1800_COLOR",
+            "ESP_043731_1655_COLOR",
+            "ESP_043714_2130_COLOR",
+            "ESP_044908_1550_COLOR"
+          ],
+          "is_reciprocal": true
+        },
+        {
+          "similar_id": "ESP_043714_2130_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044909_1450_COLOR",
+            "ESP_044767_1695_COLOR",
+            "ESP_044394_1625_COLOR",
+            "ESP_044518_1670_COLOR",
+            "ESP_043632_1675_COLOR"
+          ],
+          "is_reciprocal": false
+        },
+        {
+          "similar_id": "ESP_044764_1505_COLOR",
+          "reverse_similar_ids": [
+            "ESP_044156_1560_COLOR",
+            "ESP_044377_1650_COLOR",
+            "ESP_044187_1750_COLOR",
+            "ESP_044081_2030_COLOR",
+            "ESP_044179_1650_COLOR"
+          ],
+          "is_reciprocal": false
+        }
+      ]
+    }
+  ]
+}

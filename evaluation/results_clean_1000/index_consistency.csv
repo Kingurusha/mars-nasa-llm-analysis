@@ -1,0 +1,7 @@
+check,total,passed,failed,pass_rate
+postgres_products_have_stored_browse,1000,1000,0,1.0
+postgres_stored_browse_exists_in_minio,1000,1000,0,1.0
+postgres_products_have_qdrant_vector,1000,1000,0,1.0
+qdrant_vectors_have_postgres_product,1000,1000,0,1.0
+qdrant_vector_dimension,1000,1000,0,1.0
+qdrant_duplicate_product_ids,1000,1000,0,1.0

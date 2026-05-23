@@ -1,0 +1,363 @@
+[
+  {
+    "id": "q001",
+    "query": "large impact crater on Mars surface",
+    "k": 10,
+    "relevance_type": "manual_top10_judgement",
+    "relevant_product_ids": [
+      "ESP_044177_1780_RED",
+      "ESP_044876_1800_RED",
+      "ESP_044329_1505_RED",
+      "ESP_044108_1755_RED",
+      "ESP_044164_1795_RED",
+      "ESP_043567_1880_RED",
+      "ESP_044007_2150_RED",
+      "ESP_043596_2180_RED",
+      "ESP_044781_1675_RED"
+    ]
+  },
+  {
+    "id": "q002",
+    "query": "small craters on flat terrain",
+    "k": 10,
+    "relevance_type": "manual_top10_judgement",
+    "relevant_product_ids": [
+      "ESP_044213_1430_RED",
+      "ESP_044737_1625_RED",
+      "ESP_043633_1435_RED",
+      "ESP_044186_1890_RED",
+      "ESP_043587_1535_RED",
+      "ESP_044394_1625_RED",
+      "ESP_044727_1525_RED"
+    ]
+  },
+  {
+    "id": "q003",
+    "query": "sand dunes on Mars",
+    "k": 10,
+    "relevance_type": "manual_top10_judgement",
+    "relevant_product_ids": [
+      "ESP_044414_2660_RED",
+      "ESP_044228_1440_RED",
+      "ESP_044794_2620_COLOR",
+      "ESP_044783_2585_RED",
+      "ESP_044054_1675_COLOR",
+      "ESP_044179_1650_RED",
+      "ESP_043779_1890_RED",
+      "ESP_044675_1450_RED",
+      "ESP_044761_1725_COLOR"
+    ]
+  },
+  {
+    "id": "q004",
+    "query": "dark dune field",
+    "k": 10,
+    "relevance_type": "manual_top10_judgement",
+    "relevant_product_ids": [
+      "ESP_044086_1415_RED",
+      "ESP_044882_2650_RED",
+      "ESP_044892_1695_COLOR",
+      "ESP_044414_2660_RED",
+      "ESP_043727_1805_RED",
+      "ESP_044072_1300_COLOR"
+    ]
+  },
+  {
+    "id": "q005",
+    "query": "bright layered terrain",
+    "k": 10,
+    "relevance_type": "manual_top10_judgement",
+    "relevant_product_ids": [
+      "ESP_044741_1550_COLOR",
+      "ESP_043963_1550_COLOR",
+      "ESP_044826_1690_COLOR",
+      "ESP_044734_1755_COLOR",
+      "ESP_044048_1740_COLOR",
+      "ESP_044139_1800_COLOR",
+      "ESP_044798_1880_COLOR",
+      "ESP_044881_1425_COLOR"
+    ]
+  },
+  {
+    "id": "q006",
+    "query": "canyon or valley on Mars",
+    "k": 10,
+    "relevance_type": "manual_top10_judgement",
+    "relevant_product_ids": [
+      "ESP_044783_2585_RED",
+      "ESP_044264_1440_RED",
+      "ESP_044298_1730_RED",
+      "ESP_044776_2035_RED",
+      "ESP_044329_1955_RED",
+      "ESP_044228_1440_RED",
+      "ESP_044179_1650_RED",
+      "ESP_044826_1690_RED",
+      "ESP_043962_1755_RED",
+      "ESP_044338_1690_RED"
+    ]
+  },
+  {
+    "id": "q007",
+    "query": "rocky surface with rough texture",
+    "k": 10,
+    "relevance_type": "manual_top10_judgement",
+    "relevant_product_ids": [
+      "ESP_044389_1605_COLOR",
+      "ESP_043937_1525_COLOR",
+      "ESP_044296_1455_COLOR",
+      "ESP_044722_2030_COLOR",
+      "ESP_044070_1570_COLOR",
+      "ESP_044332_1915_COLOR",
+      "ESP_043858_1485_COLOR"
+    ]
+  },
+  {
+    "id": "q008",
+    "query": "smooth flat Martian plain",
+    "k": 10,
+    "relevance_type": "manual_top10_judgement",
+    "relevant_product_ids": [
+      "ESP_044675_1450_RED",
+      "ESP_043720_1715_RED",
+      "ESP_044729_2635_RED",
+      "ESP_043740_2335_RED",
+      "ESP_044048_1740_COLOR",
+      "ESP_044748_1670_RED",
+      "ESP_044882_2650_RED",
+      "ESP_044783_2585_RED"
+    ]
+  },
+  {
+    "id": "q009",
+    "query": "long linear surface features",
+    "k": 10,
+    "relevance_type": "manual_top10_judgement",
+    "relevant_product_ids": [
+      "ESP_044115_2270_COLOR",
+      "ESP_043723_1885_COLOR",
+      "ESP_044717_2205_COLOR",
+      "ESP_044276_2305_COLOR",
+      "ESP_044329_2685_COLOR",
+      "ESP_044242_1520_COLOR",
+      "ESP_043983_2275_COLOR",
+      "ESP_044814_2270_COLOR",
+      "ESP_043712_2220_COLOR",
+      "ESP_044411_1390_COLOR"
+    ]
+  },
+  {
+    "id": "q010",
+    "query": "circular geological structure",
+    "k": 10,
+    "relevance_type": "manual_top10_judgement",
+    "relevant_product_ids": [
+      "ESP_043596_2180_RED",
+      "ESP_044734_2315_COLOR",
+      "ESP_044843_1445_RED",
+      "ESP_043670_2170_RED",
+      "ESP_044177_1780_RED",
+      "ESP_044007_2150_RED",
+      "ESP_043567_1880_RED",
+      "ESP_044327_2155_RED",
+      "ESP_044186_1890_RED",
+      "ESP_044107_2155_RED"
+    ]
+  },
+  {
+  "id": "q011",
+  "query": "dark slope streaks on Martian terrain",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_044675_1450_RED",
+    "ESP_044882_2650_RED",
+    "ESP_043918_1770_RED",
+    "ESP_044776_2655_RED",
+    "ESP_044513_1500_RED",
+    "ESP_044706_2670_RED"
+  ]
+},
+{
+  "id": "q012",
+  "query": "branching channels on Mars surface",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_044355_1915_RED",
+    "ESP_044122_2335_RED",
+    "ESP_044675_1450_RED"
+  ]
+},
+{
+  "id": "q013",
+  "query": "layered sedimentary deposits",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_043963_1550_COLOR",
+    "ESP_043677_2300_COLOR",
+    "ESP_043602_1410_COLOR",
+    "ESP_043937_1525_COLOR",
+    "ESP_044506_2245_COLOR",
+    "ESP_044838_1790_COLOR",
+    "ESP_043997_2210_COLOR",
+    "ESP_044507_2215_COLOR",
+    "ESP_044342_1500_COLOR"
+  ]
+},
+{
+  "id": "q014",
+  "query": "bright deposits inside a crater",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_044876_1800_RED",
+    "ESP_043615_1425_RED",
+    "ESP_044177_1780_RED",
+    "ESP_043632_1675_RED",
+    "ESP_044908_1550_COLOR"
+  ]
+},
+{
+  "id": "q015",
+  "query": "irregular chaotic terrain",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_043979_2535_COLOR",
+    "ESP_044294_1555_RED",
+    "ESP_044736_1805_RED"
+  ]
+},
+{
+  "id": "q016",
+  "query": "polygonal surface patterns",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_044165_2575_RED",
+    "ESP_044872_2655_COLOR",
+    "ESP_044007_2575_RED",
+    "ESP_044775_2605_RED",
+    "ESP_044684_2615_RED",
+    "ESP_044728_2655_COLOR",
+    "ESP_043923_1655_COLOR",
+    "ESP_043664_2590_RED",
+    "ESP_044759_2550_RED"
+  ]
+},
+{
+  "id": "q017",
+  "query": "ridges crossing the Martian surface",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_044675_1450_RED",
+    "ESP_044142_1735_COLOR",
+    "ESP_044048_1740_COLOR",
+    "ESP_044122_2335_RED",
+    "ESP_043720_1715_RED",
+    "ESP_044073_1655_RED"
+  ]
+},
+{
+  "id": "q018",
+  "query": "isolated hill or mound on Mars",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_044826_1690_RED",
+    "ESP_044186_1890_RED",
+    "ESP_044179_1650_RED"
+  ]
+},
+{
+  "id": "q019",
+  "query": "crater wall with visible erosion",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_043615_1425_RED",
+    "ESP_044843_1445_RED"
+  ]
+},
+{
+  "id": "q020",
+  "query": "fan-shaped deposit on Mars",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_043738_2570_RED",
+    "ESP_043636_2535_RED"
+  ]
+},
+{
+  "id": "q021",
+  "query": "fractured surface terrain",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_044503_1610_COLOR",
+    "ESP_044342_1500_COLOR",
+    "ESP_044003_1485_COLOR",
+    "ESP_044326_2045_COLOR"
+  ]
+},
+{
+  "id": "q022",
+  "query": "steep cliff or scarp on Mars",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_043836_1720_RED",
+    "ESP_044776_2035_RED",
+    "ESP_044167_1725_COLOR",
+    "ESP_044675_1450_RED",
+    "ESP_044355_1915_RED",
+    "ESP_043577_1915_RED",
+    "ESP_044734_1755_COLOR"
+  ]
+},
+{
+  "id": "q023",
+  "query": "terrain with many parallel lines",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_044342_1500_COLOR",
+    "ESP_044722_2030_COLOR",
+    "ESP_044794_2620_COLOR",
+    "ESP_044826_1690_COLOR"
+  ]
+},
+{
+  "id": "q024",
+  "query": "dark spots on bright terrain",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_044139_1800_COLOR",
+    "ESP_043696_1655_COLOR",
+    "ESP_043979_2535_COLOR",
+    "ESP_044126_1465_RED",
+    "ESP_043932_2240_RED",
+    "ESP_043846_1790_RED",
+    "ESP_044814_1735_COLOR"
+  ]
+},
+{
+  "id": "q025",
+  "query": "unusual color variation on Mars surface",
+  "k": 10,
+  "relevance_type": "manual_top10_judgement",
+  "relevant_product_ids": [
+    "ESP_043677_2300_COLOR",
+    "ESP_044710_2410_COLOR",
+    "ESP_044227_2105_COLOR",
+    "ESP_044505_1470_COLOR",
+    "ESP_044122_2335_COLOR",
+    "ESP_044090_2360_COLOR",
+    "ESP_043663_2215_COLOR"
+  ]
+}
+]

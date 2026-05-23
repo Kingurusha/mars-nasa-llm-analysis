@@ -1,0 +1,14 @@
+﻿{
+  "profileKey": "msl-mardi-mars",
+  "enabled": false,
+  "q": "*:*",
+  "fq": [
+    "ATLAS_INSTRUMENT_NAME:mardi",
+    "INSTRUMENT_HOST_ID:msl",
+    "TARGET_NAME:mars"
+  ],
+  "rows": 25,
+  "fl": [],
+  "maxPagesPerRun": 5,
+  "maxProductsPerRun": 150
+}

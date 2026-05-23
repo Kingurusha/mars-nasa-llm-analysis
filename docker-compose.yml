@@ -10,7 +10,7 @@ services:
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
     volumes:
-      - postgres_data:/var/lib/postgresql/data
+      - D:/mars-docker-data/postgres:/var/lib/postgresql/data
     ports:
       - "127.0.0.1:5432:5432"
 
@@ -19,7 +19,7 @@ services:
     container_name: mars-qdrant
     restart: always
     volumes:
-      - qdrant_data:/qdrant/storage
+      - D:/mars-docker-data/qdrant:/qdrant/storage
     ports:
       - "127.0.0.1:6333:6333"
       - "127.0.0.1:6334:6334"
@@ -33,7 +33,7 @@ services:
       MINIO_ROOT_USER: ${MINIO_ROOT_USER}
       MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
     volumes:
-      - minio_data:/data
+      - D:/mars-docker-data/minio:/data
     ports:
       - "127.0.0.1:9000:9000"
       - "127.0.0.1:9001:9001"
@@ -71,6 +71,7 @@ services:
     environment:
       SERVER_PORT: 8082
       OPENAI_API_KEY: ${OPENAI_API_KEY}
+      SPRING_CODEC_MAX_IN_MEMORY_SIZE: 10MB
     ports:
       - "127.0.0.1:8082:8082"
 
@@ -95,6 +96,7 @@ services:
       QDRANT_HOST: qdrant
       QDRANT_PORT: 6333
       QDRANT_URL: http://qdrant:6333
+      QDRANT_BASE_URL: http://qdrant:6333
 
       MINIO_ENDPOINT: http://minio:9000
       MINIO_URL: http://minio:9000
@@ -124,10 +126,10 @@ services:
       SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD}
       SPRING_JPA_HIBERNATE_DDL_AUTO: update
 
-      CATALOG_SERVICE_BASE_URL: http://data-service:8083
+      CATALOG_SERVICE_BASE_URL: http://data-service:8083/api/images
       CATALOG_SERVICE_TIMEOUT_SECONDS: 10
 
-      ANALYSIS_SERVICE_BASE_URL: http://analysis-service:8082
+      ANALYSIS_SERVICE_BASE_URL: http://analysis-service:8082/api
       ANALYSIS_SERVICE_TIMEOUT_SECONDS: 60
 
       JWT_SECRET: ${JWT_SECRET}
@@ -148,8 +150,3 @@ services:
       - backend-web
     ports:
       - "127.0.0.1:3000:80"
-
-volumes:
-  postgres_data:
-  qdrant_data:
-  minio_data:

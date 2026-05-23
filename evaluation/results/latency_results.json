@@ -1,0 +1,2471 @@
+{
+  "warmup_runs": 10,
+  "measured_runs": 100,
+  "test_product_id": "ESP_044177_1780_RED",
+  "results": [
+    {
+      "summary": {
+        "operation": "semantic_search_top10",
+        "runs": 100,
+        "success_count": 100,
+        "failure_count": 0,
+        "success_rate": 1.0,
+        "mean_ms": 35.22,
+        "median_ms": 32.97,
+        "p95_ms": 47.34,
+        "min_ms": 29.26,
+        "max_ms": 72.56
+      },
+      "measurements": [
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 47.33719999967434,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 38.216900000406895,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 37.677199999961886,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 44.32950000045821,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 36.49769999901764,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.484699998851283,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.496600000537,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 35.1650000011432,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.70849999919301,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.41270000055374,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.729099999618484,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.52680000170949,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.85840000009921,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.30030000102124,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.39980000014475,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.63270000045304,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.25760000006994,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.88600000066799,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 36.721699998452095,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 42.127099999561324,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 38.11429999950633,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 35.04359999897133,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.28149999995367,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 35.99190000022645,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.490300000063144,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.1113999998488,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 44.51289999997243,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.72470000067551,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 35.2547999991657,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 38.72640000008687,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 34.280200001376215,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.83309999985795,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.62619999986782,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 35.216700000091805,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 49.90360000010696,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 56.53910000000906,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 45.719699999608565,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 72.55609999992885,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 37.121100000149454,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 35.531599998648744,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 35.93449999971199,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 34.698999999818625,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 34.43609999885666,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.38330000042333,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 34.239099999467726,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 36.305699999502394,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.012600000802195,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.779200000528363,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.709599999681814,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.922899999495712,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 60.38960000114457,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 34.5404999989114,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.34080000038375,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.599500000083935,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 59.09819999942556,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 43.24389999965206,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.4923999998864,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.297100000098,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.05999999954656,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 47.12619999918388,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.924999999115244,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.435900000156835,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.97940000084054,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 29.757999998764717,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.026099999508006,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.29300000020885,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 34.7222000000329,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.163400000878028,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 29.821100000845036,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.536000000414788,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.79230000023381,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.0427000001946,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.697000000349362,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 29.733899998973357,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 29.986199999257224,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.18789999987348,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.163699999728124,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.23889999935636,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.408299999384326,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.823300000221934,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 33.37409999949159,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 29.33649999977206,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.193700000381796,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.25430000020424,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.33980000145675,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 46.085400001175,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 45.937599999888334,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 35.46479999931762,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.66659999967669,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 29.54200000021956,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 29.398300001048483,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.662799999845447,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.470699999976205,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.049900000652997,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.332500000440632,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.308600000760634,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.57520000079239,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 29.26139999908628,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 31.50409999943804,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 32.952100000329665,
+          "error": null
+        }
+      ]
+    },
+    {
+      "summary": {
+        "operation": "similar_images_top5",
+        "runs": 100,
+        "success_count": 100,
+        "failure_count": 0,
+        "success_rate": 1.0,
+        "mean_ms": 206.21,
+        "median_ms": 199.78,
+        "p95_ms": 252.33,
+        "min_ms": 184.71,
+        "max_ms": 271.03
+      },
+      "measurements": [
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 203.34209999964514,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 225.3259999997681,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 199.47099999990314,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 238.89729999973497,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 192.7677000003314,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 200.03379999980098,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 199.18259999940346,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 215.22119999826828,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 215.4644999991433,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 200.57559999986552,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 201.65280000037455,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 199.4749999994383,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 200.40610000069137,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 201.33829999940644,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 203.10259999860136,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 198.05059999998775,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 198.2504000006884,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 196.2454999993497,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 192.2389999999723,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 198.4165000012581,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 198.89990000046964,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 189.67150000025867,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 255.54969999939203,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 184.7061999997095,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 190.80439999925147,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 193.10530000075232,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 202.48000000174216,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 186.6381999989244,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 191.56199999997625,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 193.7417999997706,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 188.82980000125826,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 208.32940000036615,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 212.12569999988773,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 197.12449999860837,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 211.7262000010669,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 210.20320000025094,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 192.9751000006945,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 192.6843999990524,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 216.01190000001225,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 202.11949999975332,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 198.77900000028603,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 188.4159000001091,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 271.0263999997551,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 187.8297000002931,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 194.3145999994158,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 230.88800000004994,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 210.60190000025614,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 264.85539999885077,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 199.46730000083335,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 193.85789999978442,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 189.59209999957238,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 198.8822999992408,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 192.04850000096485,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 196.2997999999061,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 199.52209999974002,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 201.54139999976906,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 210.06350000061502,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 228.80519999853277,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 207.33840000139026,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 212.31520000037563,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 214.04839999922842,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 207.63850000003004,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 201.45790000060515,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 265.2293999999529,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 208.08840000063356,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 252.2965000007389,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 206.46210000086285,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 200.11979999981122,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 210.76089999951364,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 240.64370000087365,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 211.54639999986102,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 225.50419999970472,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 196.20249999934458,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 216.14490000138176,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 205.76749999963795,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 193.47340000058466,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 186.77260000004026,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 238.48849999922095,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 187.8868000003422,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 194.40000000031432,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 252.32630000027712,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 187.06050000037067,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 189.61510000008275,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 189.11340000158816,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 202.23389999955543,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 202.23410000107833,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 198.35580000108166,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 199.37969999955385,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 190.5709000002389,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 224.6677000002819,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 196.62670000070648,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 209.68360000006214,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 193.52819999949133,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 189.9321000000782,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 196.83040000018082,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 229.94570000082604,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 257.01739999931306,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 192.90820000060194,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 194.67980000081297,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 185.93369999871356,
+          "error": null
+        }
+      ]
+    },
+    {
+      "summary": {
+        "operation": "metadata_search_top10",
+        "runs": 100,
+        "success_count": 100,
+        "failure_count": 0,
+        "success_rate": 1.0,
+        "mean_ms": 9.87,
+        "median_ms": 8.15,
+        "p95_ms": 22.53,
+        "min_ms": 6.81,
+        "max_ms": 30.03
+      },
+      "measurements": [
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.408200001213118,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.583700000599492,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 14.993799999501789,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 13.419900000371854,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 15.44339999963995,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 14.082699999562465,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 9.330099999715458,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.361100000911392,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.86550000157149,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 22.530700000061188,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.390000000668806,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.932300001106341,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 30.0279999992199,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 9.900700000798679,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.22379999954137,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.574600000225473,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.560399999420042,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.650699999430799,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.6301999997667735,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.599400000093738,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.260999999038177,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.31109999853652,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.851700000173878,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.803300000887248,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.242400001108763,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.760599999732221,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 27.64759999990929,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 9.233200000380748,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.626400000139256,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.652900000015507,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.138400000461843,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.445199999187025,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.520800000042072,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 11.456700000053388,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.895099999586819,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.9222000003937865,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.155399998940993,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.8657000012754,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 9.541299999909825,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.227500000430155,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 28.294800000367104,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 10.525600000619306,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 9.862499999144347,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 9.692999999970198,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.399600001212093,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.904700000130106,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 9.70940000115661,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 20.872299999609822,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.227700000134064,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 10.334799999327515,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 10.048500000266358,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.34229999964009,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.92869999895629,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.729199998721015,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.09300000037183,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.873900000049616,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.708799999818439,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.15370000054827,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.2584999998071,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 26.191700000708806,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.28010000057111,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.936900001368485,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.545500000560423,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.388600000922452,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.143999999243533,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.165699998950004,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.879599999592756,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 10.24900000084017,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 9.120400000028894,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.98919999942882,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.400500000585453,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.388899999568821,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.700800000748131,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.976099999723374,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.458800000677002,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.729400000243913,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.881699999416014,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.591800000227522,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.220799998322036,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.216399999379064,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.276400001501315,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.216800000605872,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 25.463699999818346,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.806899998991867,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 17.072200000257,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 9.520399999018991,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.126500000595115,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.6081999995949445,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.191700000475976,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.227800000691786,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 10.099500001160777,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 13.718600001084269,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 10.514800000237301,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.748000000196043,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.923600000140141,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.810299999619019,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.354700001087622,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.030599999983679,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.03989999985788,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 8.058600000367733,
+          "error": null
+        }
+      ]
+    },
+    {
+      "summary": {
+        "operation": "image_details",
+        "runs": 100,
+        "success_count": 100,
+        "failure_count": 0,
+        "success_rate": 1.0,
+        "mean_ms": 5.73,
+        "median_ms": 5.27,
+        "p95_ms": 7.56,
+        "min_ms": 4.51,
+        "max_ms": 27.08
+      },
+      "measurements": [
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.81240000044636,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.866600000241306,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.954899999574991,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.766599999129539,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.351000001610373,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.758999999467051,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.800899998372188,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.699600000094506,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.89959999868006,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.239299998720526,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.412399999841,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.396799999289215,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.91640000109328,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.366900000808528,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.965399999491638,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.565999999613268,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.885300000751158,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.81720000061614,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.718700000012177,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.718199999842909,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.347300000721589,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.4804000010335585,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.902399999991758,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.0449999998818384,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.6155999989423435,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.509000000325614,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.801299999802723,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.199500001253909,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.23279999854276,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.872600000860984,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.367699999827892,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.969399999434245,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.590300001334981,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.704400000468013,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.874900000184425,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.118599998444552,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.9405999998271,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 27.079600000433857,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.600000000413274,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.949299998974311,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.8994999997376,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.926999999952386,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.4482000014104415,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.590599999573897,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.92839999969874,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.427500000223517,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.21080000018992,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.96000000021013,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.427199999758159,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.8030000000144355,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 9.091099998840946,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.527899998924113,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.967000000964617,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.115899999713292,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.100500000480679,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.515799999353476,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.770999999891501,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.003199999919161,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.1289999992150115,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.666700000598212,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.055899999206304,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.02039999992121,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.89719999859517,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.819100000531762,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.191099999137805,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.621500000212109,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.590700000335346,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.860499999267631,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.886000000624335,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.690700001447112,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.282299998725648,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.069900000307825,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.212399999436457,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 4.748899998958223,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.43649999963236,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.691400001524016,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.633000000671018,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.434499998955289,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.374900000286289,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.929100000183098,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.559900001069764,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.935699999303324,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.648100001053535,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.262799999400158,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.546999998841784,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.736799999795039,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.026099999668077,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.8458000003156485,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.397699998866301,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.711300000257324,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.196399999476853,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.275100000289967,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.1277999991725665,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.351399999606656,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 7.9495000009046635,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.92440000057104,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.790900000647525,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 6.007300000419491,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 9.417200000825687,
+          "error": null
+        },
+        {
+          "ok": true,
+          "status_code": 200,
+          "elapsed_ms": 5.3870000010647345,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

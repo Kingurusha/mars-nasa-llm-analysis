@@ -1,0 +1,3363 @@
+[
+  {
+    "query_id": "q001",
+    "query": "large impact crater on Mars surface",
+    "returned_count": 10,
+    "judged_relevant_count": 9,
+    "relevant_at_3": 2,
+    "precision_at_3": 0.6667,
+    "relevant_at_5": 4,
+    "precision_at_5": 0.8,
+    "relevant_at_10": 9,
+    "precision_at_10": 0.9,
+    "returned_product_ids": [
+      "ESP_044177_1780_RED",
+      "ESP_044516_1710_RED",
+      "ESP_044876_1800_RED",
+      "ESP_044329_1505_RED",
+      "ESP_044108_1755_RED",
+      "ESP_044164_1795_RED",
+      "ESP_043567_1880_RED",
+      "ESP_044007_2150_RED",
+      "ESP_043596_2180_RED",
+      "ESP_044781_1675_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044177_1780_RED",
+      "ESP_044781_1675_RED",
+      "ESP_043596_2180_RED",
+      "ESP_043567_1880_RED",
+      "ESP_044007_2150_RED",
+      "ESP_044164_1795_RED",
+      "ESP_044876_1800_RED",
+      "ESP_044329_1505_RED",
+      "ESP_044108_1755_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044177_1780_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044177_1780_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.36632633,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044516_1710_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044516_1710_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3614108,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044876_1800_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044876_1800_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.36037767,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044329_1505_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044329_1505_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35694128,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044108_1755_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044108_1755_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35668403,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044164_1795_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044164_1795_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35666114,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043567_1880_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043567_1880_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35435304,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044007_2150_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044007_2150_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35336602,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043596_2180_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043596_2180_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35271326,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044781_1675_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044781_1675_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35268906,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q002",
+    "query": "small craters on flat terrain",
+    "returned_count": 10,
+    "judged_relevant_count": 7,
+    "relevant_at_3": 2,
+    "precision_at_3": 0.6667,
+    "relevant_at_5": 3,
+    "precision_at_5": 0.6,
+    "relevant_at_10": 7,
+    "precision_at_10": 0.7,
+    "returned_product_ids": [
+      "ESP_044213_1430_RED",
+      "ESP_044737_1625_RED",
+      "ESP_043763_1320_RED",
+      "ESP_043632_1675_RED",
+      "ESP_043633_1435_RED",
+      "ESP_044186_1890_RED",
+      "ESP_043587_1535_RED",
+      "ESP_044394_1625_RED",
+      "ESP_044211_1410_RED",
+      "ESP_044727_1525_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044737_1625_RED",
+      "ESP_044186_1890_RED",
+      "ESP_043587_1535_RED",
+      "ESP_044394_1625_RED",
+      "ESP_044727_1525_RED",
+      "ESP_044213_1430_RED",
+      "ESP_043633_1435_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044213_1430_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044213_1430_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34598517,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044737_1625_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044737_1625_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34476233,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043763_1320_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043763_1320_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34374666,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043632_1675_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043632_1675_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3435906,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043633_1435_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043633_1435_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34033802,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044186_1890_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044186_1890_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34024513,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043587_1535_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043587_1535_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33975467,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044394_1625_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044394_1625_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33685744,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044211_1410_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044211_1410_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33681142,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044727_1525_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044727_1525_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33665586,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q003",
+    "query": "sand dunes on Mars",
+    "returned_count": 10,
+    "judged_relevant_count": 9,
+    "relevant_at_3": 3,
+    "precision_at_3": 1.0,
+    "relevant_at_5": 4,
+    "precision_at_5": 0.8,
+    "relevant_at_10": 9,
+    "precision_at_10": 0.9,
+    "returned_product_ids": [
+      "ESP_044414_2660_RED",
+      "ESP_044228_1440_RED",
+      "ESP_044794_2620_COLOR",
+      "ESP_044783_2585_RED",
+      "ESP_044177_1780_RED",
+      "ESP_044054_1675_COLOR",
+      "ESP_044179_1650_RED",
+      "ESP_043779_1890_RED",
+      "ESP_044675_1450_RED",
+      "ESP_044761_1725_COLOR"
+    ],
+    "relevant_product_ids": [
+      "ESP_044179_1650_RED",
+      "ESP_043779_1890_RED",
+      "ESP_044228_1440_RED",
+      "ESP_044783_2585_RED",
+      "ESP_044675_1450_RED",
+      "ESP_044761_1725_COLOR",
+      "ESP_044794_2620_COLOR",
+      "ESP_044054_1675_COLOR",
+      "ESP_044414_2660_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044414_2660_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044414_2660_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3262213,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044228_1440_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044228_1440_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31623727,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044794_2620_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044794_2620_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31340933,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044783_2585_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044783_2585_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31274873,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044177_1780_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044177_1780_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31265992,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044054_1675_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044054_1675_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31185567,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044179_1650_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044179_1650_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31126207,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043779_1890_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043779_1890_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31017438,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044675_1450_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044675_1450_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30956036,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044761_1725_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044761_1725_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30872726,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q004",
+    "query": "dark dune field",
+    "returned_count": 10,
+    "judged_relevant_count": 6,
+    "relevant_at_3": 1,
+    "precision_at_3": 0.3333,
+    "relevant_at_5": 2,
+    "precision_at_5": 0.4,
+    "relevant_at_10": 6,
+    "precision_at_10": 0.6,
+    "returned_product_ids": [
+      "ESP_043979_2535_COLOR",
+      "ESP_044086_1415_RED",
+      "ESP_044794_2620_COLOR",
+      "ESP_043719_1725_COLOR",
+      "ESP_044882_2650_RED",
+      "ESP_044892_1695_COLOR",
+      "ESP_044414_2660_RED",
+      "ESP_043727_1805_RED",
+      "ESP_044230_1745_COLOR",
+      "ESP_044072_1300_COLOR"
+    ],
+    "relevant_product_ids": [
+      "ESP_044072_1300_COLOR",
+      "ESP_044892_1695_COLOR",
+      "ESP_044086_1415_RED",
+      "ESP_044882_2650_RED",
+      "ESP_043727_1805_RED",
+      "ESP_044414_2660_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_043979_2535_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043979_2535_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29395568,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044086_1415_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044086_1415_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29198885,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044794_2620_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044794_2620_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29152983,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043719_1725_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043719_1725_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2894045,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044882_2650_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044882_2650_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2889647,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044892_1695_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044892_1695_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28405833,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044414_2660_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044414_2660_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28154385,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043727_1805_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043727_1805_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28117713,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044230_1745_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044230_1745_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28097388,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044072_1300_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044072_1300_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28080803,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q005",
+    "query": "bright layered terrain",
+    "returned_count": 10,
+    "judged_relevant_count": 8,
+    "relevant_at_3": 3,
+    "precision_at_3": 1.0,
+    "relevant_at_5": 4,
+    "precision_at_5": 0.8,
+    "relevant_at_10": 8,
+    "precision_at_10": 0.8,
+    "returned_product_ids": [
+      "ESP_044741_1550_COLOR",
+      "ESP_043963_1550_COLOR",
+      "ESP_044826_1690_COLOR",
+      "ESP_044211_1410_COLOR",
+      "ESP_044734_1755_COLOR",
+      "ESP_044794_2620_COLOR",
+      "ESP_044048_1740_COLOR",
+      "ESP_044139_1800_COLOR",
+      "ESP_044798_1880_COLOR",
+      "ESP_044881_1425_COLOR"
+    ],
+    "relevant_product_ids": [
+      "ESP_044826_1690_COLOR",
+      "ESP_044139_1800_COLOR",
+      "ESP_044798_1880_COLOR",
+      "ESP_043963_1550_COLOR",
+      "ESP_044741_1550_COLOR",
+      "ESP_044881_1425_COLOR",
+      "ESP_044048_1740_COLOR",
+      "ESP_044734_1755_COLOR"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044741_1550_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044741_1550_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28588742,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043963_1550_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043963_1550_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2855722,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044826_1690_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044826_1690_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28537512,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044211_1410_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044211_1410_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2851306,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044734_1755_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044734_1755_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28501207,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044794_2620_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044794_2620_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28246748,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044048_1740_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044048_1740_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28229305,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044139_1800_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044139_1800_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2816084,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044798_1880_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044798_1880_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.281592,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044881_1425_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044881_1425_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28036046,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q006",
+    "query": "canyon or valley on Mars",
+    "returned_count": 10,
+    "judged_relevant_count": 10,
+    "relevant_at_3": 3,
+    "precision_at_3": 1.0,
+    "relevant_at_5": 5,
+    "precision_at_5": 1.0,
+    "relevant_at_10": 10,
+    "precision_at_10": 1.0,
+    "returned_product_ids": [
+      "ESP_044783_2585_RED",
+      "ESP_044264_1440_RED",
+      "ESP_044298_1730_RED",
+      "ESP_044776_2035_RED",
+      "ESP_044329_1955_RED",
+      "ESP_044228_1440_RED",
+      "ESP_044179_1650_RED",
+      "ESP_044826_1690_RED",
+      "ESP_043962_1755_RED",
+      "ESP_044338_1690_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044179_1650_RED",
+      "ESP_043962_1755_RED",
+      "ESP_044228_1440_RED",
+      "ESP_044783_2585_RED",
+      "ESP_044826_1690_RED",
+      "ESP_044264_1440_RED",
+      "ESP_044298_1730_RED",
+      "ESP_044776_2035_RED",
+      "ESP_044338_1690_RED",
+      "ESP_044329_1955_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044783_2585_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044783_2585_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3261525,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044264_1440_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044264_1440_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32203713,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044298_1730_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044298_1730_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3216018,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044776_2035_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044776_2035_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32122165,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044329_1955_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044329_1955_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32042378,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044228_1440_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044228_1440_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.319768,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044179_1650_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044179_1650_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31976196,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044826_1690_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044826_1690_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3188644,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043962_1755_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043962_1755_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31847668,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044338_1690_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044338_1690_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31836304,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q007",
+    "query": "rocky surface with rough texture",
+    "returned_count": 10,
+    "judged_relevant_count": 7,
+    "relevant_at_3": 2,
+    "precision_at_3": 0.6667,
+    "relevant_at_5": 4,
+    "precision_at_5": 0.8,
+    "relevant_at_10": 7,
+    "precision_at_10": 0.7,
+    "returned_product_ids": [
+      "ESP_044389_1605_COLOR",
+      "ESP_043920_2270_COLOR",
+      "ESP_043937_1525_COLOR",
+      "ESP_044296_1455_COLOR",
+      "ESP_044722_2030_COLOR",
+      "ESP_043997_2210_COLOR",
+      "ESP_044070_1570_COLOR",
+      "ESP_044756_2300_COLOR",
+      "ESP_044332_1915_COLOR",
+      "ESP_043858_1485_COLOR"
+    ],
+    "relevant_product_ids": [
+      "ESP_044389_1605_COLOR",
+      "ESP_043937_1525_COLOR",
+      "ESP_044722_2030_COLOR",
+      "ESP_044332_1915_COLOR",
+      "ESP_044296_1455_COLOR",
+      "ESP_044070_1570_COLOR",
+      "ESP_043858_1485_COLOR"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044389_1605_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044389_1605_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3144964,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043920_2270_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043920_2270_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31329903,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043937_1525_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043937_1525_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30909237,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044296_1455_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044296_1455_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30750483,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044722_2030_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044722_2030_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30728453,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043997_2210_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043997_2210_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30663696,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044070_1570_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044070_1570_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30581623,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044756_2300_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044756_2300_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30560493,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044332_1915_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044332_1915_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3055191,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043858_1485_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043858_1485_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3045357,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q008",
+    "query": "smooth flat Martian plain",
+    "returned_count": 10,
+    "judged_relevant_count": 8,
+    "relevant_at_3": 3,
+    "precision_at_3": 1.0,
+    "relevant_at_5": 5,
+    "precision_at_5": 1.0,
+    "relevant_at_10": 8,
+    "precision_at_10": 0.8,
+    "returned_product_ids": [
+      "ESP_044675_1450_RED",
+      "ESP_043720_1715_RED",
+      "ESP_044729_2635_RED",
+      "ESP_043740_2335_RED",
+      "ESP_044048_1740_COLOR",
+      "ESP_044748_1670_RED",
+      "ESP_044329_1955_RED",
+      "ESP_044882_2650_RED",
+      "ESP_044838_1790_RED",
+      "ESP_044783_2585_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044748_1670_RED",
+      "ESP_044783_2585_RED",
+      "ESP_044882_2650_RED",
+      "ESP_043720_1715_RED",
+      "ESP_044729_2635_RED",
+      "ESP_044675_1450_RED",
+      "ESP_043740_2335_RED",
+      "ESP_044048_1740_COLOR"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044675_1450_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044675_1450_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31820416,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043720_1715_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043720_1715_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3167044,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044729_2635_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044729_2635_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3150864,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043740_2335_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043740_2335_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31463432,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044048_1740_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044048_1740_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31451762,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044748_1670_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044748_1670_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31369382,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044329_1955_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044329_1955_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3130458,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044882_2650_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044882_2650_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31292456,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044838_1790_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044838_1790_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31225145,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044783_2585_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044783_2585_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3122368,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q009",
+    "query": "long linear surface features",
+    "returned_count": 10,
+    "judged_relevant_count": 10,
+    "relevant_at_3": 3,
+    "precision_at_3": 1.0,
+    "relevant_at_5": 5,
+    "precision_at_5": 1.0,
+    "relevant_at_10": 10,
+    "precision_at_10": 1.0,
+    "returned_product_ids": [
+      "ESP_044115_2270_COLOR",
+      "ESP_043723_1885_COLOR",
+      "ESP_044717_2205_COLOR",
+      "ESP_044276_2305_COLOR",
+      "ESP_044329_2685_COLOR",
+      "ESP_044242_1520_COLOR",
+      "ESP_043983_2275_COLOR",
+      "ESP_044814_2270_COLOR",
+      "ESP_043712_2220_COLOR",
+      "ESP_044411_1390_COLOR"
+    ],
+    "relevant_product_ids": [
+      "ESP_044115_2270_COLOR",
+      "ESP_044276_2305_COLOR",
+      "ESP_044411_1390_COLOR",
+      "ESP_044242_1520_COLOR",
+      "ESP_044329_2685_COLOR",
+      "ESP_043712_2220_COLOR",
+      "ESP_043723_1885_COLOR",
+      "ESP_044814_2270_COLOR",
+      "ESP_043983_2275_COLOR",
+      "ESP_044717_2205_COLOR"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044115_2270_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044115_2270_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3086257,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043723_1885_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043723_1885_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30521747,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044717_2205_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044717_2205_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30271986,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044276_2305_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044276_2305_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30092144,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044329_2685_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044329_2685_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29989797,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044242_1520_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044242_1520_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29980338,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043983_2275_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043983_2275_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29816154,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044814_2270_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044814_2270_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2979912,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043712_2220_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043712_2220_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29741305,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044411_1390_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044411_1390_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29709113,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q010",
+    "query": "circular geological structure",
+    "returned_count": 10,
+    "judged_relevant_count": 10,
+    "relevant_at_3": 3,
+    "precision_at_3": 1.0,
+    "relevant_at_5": 5,
+    "precision_at_5": 1.0,
+    "relevant_at_10": 10,
+    "precision_at_10": 1.0,
+    "returned_product_ids": [
+      "ESP_043596_2180_RED",
+      "ESP_044734_2315_COLOR",
+      "ESP_044843_1445_RED",
+      "ESP_043670_2170_RED",
+      "ESP_044177_1780_RED",
+      "ESP_044007_2150_RED",
+      "ESP_043567_1880_RED",
+      "ESP_044327_2155_RED",
+      "ESP_044186_1890_RED",
+      "ESP_044107_2155_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044177_1780_RED",
+      "ESP_044186_1890_RED",
+      "ESP_043596_2180_RED",
+      "ESP_044843_1445_RED",
+      "ESP_043567_1880_RED",
+      "ESP_044734_2315_COLOR",
+      "ESP_044107_2155_RED",
+      "ESP_044327_2155_RED",
+      "ESP_043670_2170_RED",
+      "ESP_044007_2150_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_043596_2180_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043596_2180_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28758684,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044734_2315_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044734_2315_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28719682,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044843_1445_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044843_1445_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28191456,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043670_2170_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043670_2170_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28081578,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044177_1780_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044177_1780_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.27994058,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044007_2150_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044007_2150_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.27829695,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043567_1880_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043567_1880_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.27797872,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044327_2155_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044327_2155_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.27744144,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044186_1890_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044186_1890_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.27692106,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044107_2155_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044107_2155_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.27614218,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q011",
+    "query": "dark slope streaks on Martian terrain",
+    "returned_count": 10,
+    "judged_relevant_count": 6,
+    "relevant_at_3": 1,
+    "precision_at_3": 0.3333,
+    "relevant_at_5": 2,
+    "precision_at_5": 0.4,
+    "relevant_at_10": 6,
+    "precision_at_10": 0.6,
+    "returned_product_ids": [
+      "ESP_044675_1450_RED",
+      "ESP_044142_1735_COLOR",
+      "ESP_044794_2620_COLOR",
+      "ESP_044783_2585_RED",
+      "ESP_044882_2650_RED",
+      "ESP_043918_1770_RED",
+      "ESP_044776_2655_RED",
+      "ESP_044513_1500_RED",
+      "ESP_044048_1740_COLOR",
+      "ESP_044706_2670_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044882_2650_RED",
+      "ESP_044513_1500_RED",
+      "ESP_043918_1770_RED",
+      "ESP_044675_1450_RED",
+      "ESP_044706_2670_RED",
+      "ESP_044776_2655_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044675_1450_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044675_1450_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.36577398,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044142_1735_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044142_1735_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.36182266,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044794_2620_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044794_2620_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35980433,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044783_2585_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044783_2585_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35760236,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044882_2650_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044882_2650_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35607237,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043918_1770_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043918_1770_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3558479,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044776_2655_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044776_2655_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3554005,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044513_1500_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044513_1500_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3548776,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044048_1740_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044048_1740_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35432416,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044706_2670_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044706_2670_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35394764,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q012",
+    "query": "branching channels on Mars surface",
+    "returned_count": 10,
+    "judged_relevant_count": 3,
+    "relevant_at_3": 1,
+    "precision_at_3": 0.3333,
+    "relevant_at_5": 3,
+    "precision_at_5": 0.6,
+    "relevant_at_10": 3,
+    "precision_at_10": 0.3,
+    "returned_product_ids": [
+      "ESP_044355_1915_RED",
+      "ESP_044794_2620_COLOR",
+      "ESP_044142_1735_COLOR",
+      "ESP_044122_2335_RED",
+      "ESP_044675_1450_RED",
+      "ESP_043662_2235_RED",
+      "ESP_044915_2205_RED",
+      "ESP_044298_1730_RED",
+      "ESP_043565_2180_RED",
+      "ESP_043962_1755_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044355_1915_RED",
+      "ESP_044122_2335_RED",
+      "ESP_044675_1450_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044355_1915_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044355_1915_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34786597,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044794_2620_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044794_2620_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.347261,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044142_1735_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044142_1735_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34365946,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044122_2335_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044122_2335_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34346864,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044675_1450_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044675_1450_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34336108,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043662_2235_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043662_2235_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3430568,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044915_2205_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044915_2205_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34202066,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044298_1730_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044298_1730_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34163272,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043565_2180_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043565_2180_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3411805,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043962_1755_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043962_1755_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34110028,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q013",
+    "query": "layered sedimentary deposits",
+    "returned_count": 10,
+    "judged_relevant_count": 9,
+    "relevant_at_3": 3,
+    "precision_at_3": 1.0,
+    "relevant_at_5": 4,
+    "precision_at_5": 0.8,
+    "relevant_at_10": 9,
+    "precision_at_10": 0.9,
+    "returned_product_ids": [
+      "ESP_043963_1550_COLOR",
+      "ESP_043677_2300_COLOR",
+      "ESP_043602_1410_COLOR",
+      "ESP_043937_1525_COLOR",
+      "ESP_044741_1550_COLOR",
+      "ESP_044506_2245_COLOR",
+      "ESP_044838_1790_COLOR",
+      "ESP_043997_2210_COLOR",
+      "ESP_044507_2215_COLOR",
+      "ESP_044342_1500_COLOR"
+    ],
+    "relevant_product_ids": [
+      "ESP_044838_1790_COLOR",
+      "ESP_044506_2245_COLOR",
+      "ESP_043677_2300_COLOR",
+      "ESP_044507_2215_COLOR",
+      "ESP_044342_1500_COLOR",
+      "ESP_043963_1550_COLOR",
+      "ESP_043937_1525_COLOR",
+      "ESP_043997_2210_COLOR",
+      "ESP_043602_1410_COLOR"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_043963_1550_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043963_1550_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.318232,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043677_2300_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043677_2300_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31767586,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043602_1410_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043602_1410_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31554475,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043937_1525_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043937_1525_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31531006,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044741_1550_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044741_1550_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31389797,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044506_2245_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044506_2245_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31206506,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044838_1790_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044838_1790_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31112087,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043997_2210_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043997_2210_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31112015,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044507_2215_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044507_2215_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31103644,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044342_1500_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044342_1500_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3104021,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q014",
+    "query": "bright deposits inside a crater",
+    "returned_count": 10,
+    "judged_relevant_count": 5,
+    "relevant_at_3": 2,
+    "precision_at_3": 0.6667,
+    "relevant_at_5": 2,
+    "precision_at_5": 0.4,
+    "relevant_at_10": 5,
+    "precision_at_10": 0.5,
+    "returned_product_ids": [
+      "ESP_044843_1445_RED",
+      "ESP_044876_1800_RED",
+      "ESP_043615_1425_RED",
+      "ESP_044329_1505_RED",
+      "ESP_043763_1320_RED",
+      "ESP_044211_1410_RED",
+      "ESP_044177_1780_RED",
+      "ESP_043632_1675_RED",
+      "ESP_043888_2155_RED",
+      "ESP_044908_1550_COLOR"
+    ],
+    "relevant_product_ids": [
+      "ESP_044177_1780_RED",
+      "ESP_043632_1675_RED",
+      "ESP_043615_1425_RED",
+      "ESP_044908_1550_COLOR",
+      "ESP_044876_1800_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044843_1445_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044843_1445_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34883252,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044876_1800_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044876_1800_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34828186,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043615_1425_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043615_1425_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34504986,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044329_1505_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044329_1505_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3447771,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043763_1320_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043763_1320_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34374744,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044211_1410_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044211_1410_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34153026,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044177_1780_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044177_1780_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34116706,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043632_1675_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043632_1675_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3410135,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043888_2155_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043888_2155_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34042057,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044908_1550_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044908_1550_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34035423,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q015",
+    "query": "irregular chaotic terrain",
+    "returned_count": 10,
+    "judged_relevant_count": 3,
+    "relevant_at_3": 1,
+    "precision_at_3": 0.3333,
+    "relevant_at_5": 1,
+    "precision_at_5": 0.2,
+    "relevant_at_10": 3,
+    "precision_at_10": 0.3,
+    "returned_product_ids": [
+      "ESP_044513_1500_RED",
+      "ESP_043979_2535_COLOR",
+      "ESP_044731_1860_RED",
+      "ESP_043717_1505_RED",
+      "ESP_044915_2205_RED",
+      "ESP_044294_1555_RED",
+      "ESP_044126_1465_RED",
+      "ESP_044722_2030_RED",
+      "ESP_043962_1755_RED",
+      "ESP_044736_1805_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044736_1805_RED",
+      "ESP_043979_2535_COLOR",
+      "ESP_044294_1555_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044513_1500_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044513_1500_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2746645,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043979_2535_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043979_2535_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.27411863,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044731_1860_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044731_1860_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.27313957,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043717_1505_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043717_1505_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2730881,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044915_2205_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044915_2205_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.27308092,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044294_1555_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044294_1555_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2724511,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044126_1465_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044126_1465_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2716591,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044722_2030_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044722_2030_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.271267,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043962_1755_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043962_1755_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2705248,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044736_1805_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044736_1805_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.27035147,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q016",
+    "query": "polygonal surface patterns",
+    "returned_count": 10,
+    "judged_relevant_count": 9,
+    "relevant_at_3": 3,
+    "precision_at_3": 1.0,
+    "relevant_at_5": 5,
+    "precision_at_5": 1.0,
+    "relevant_at_10": 9,
+    "precision_at_10": 0.9,
+    "returned_product_ids": [
+      "ESP_044165_2575_RED",
+      "ESP_044872_2655_COLOR",
+      "ESP_044007_2575_RED",
+      "ESP_044775_2605_RED",
+      "ESP_044684_2615_RED",
+      "ESP_044729_2635_RED",
+      "ESP_044728_2655_COLOR",
+      "ESP_043923_1655_COLOR",
+      "ESP_043664_2590_RED",
+      "ESP_044759_2550_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044684_2615_RED",
+      "ESP_043664_2590_RED",
+      "ESP_044775_2605_RED",
+      "ESP_044007_2575_RED",
+      "ESP_044759_2550_RED",
+      "ESP_044728_2655_COLOR",
+      "ESP_044872_2655_COLOR",
+      "ESP_043923_1655_COLOR",
+      "ESP_044165_2575_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044165_2575_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044165_2575_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3034869,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044872_2655_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044872_2655_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29952353,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044007_2575_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044007_2575_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29665327,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044775_2605_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044775_2605_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29438448,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044684_2615_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044684_2615_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29243004,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044729_2635_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044729_2635_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29083773,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044728_2655_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044728_2655_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.289318,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043923_1655_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043923_1655_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28810552,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043664_2590_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043664_2590_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28708106,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044759_2550_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044759_2550_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28547212,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q017",
+    "query": "ridges crossing the Martian surface",
+    "returned_count": 10,
+    "judged_relevant_count": 6,
+    "relevant_at_3": 2,
+    "precision_at_3": 0.6667,
+    "relevant_at_5": 3,
+    "precision_at_5": 0.6,
+    "relevant_at_10": 6,
+    "precision_at_10": 0.6,
+    "returned_product_ids": [
+      "ESP_044675_1450_RED",
+      "ESP_044142_1735_COLOR",
+      "ESP_044794_2620_COLOR",
+      "ESP_044048_1740_COLOR",
+      "ESP_044761_1725_COLOR",
+      "ESP_044139_1800_COLOR",
+      "ESP_044122_2335_RED",
+      "ESP_043720_1715_RED",
+      "ESP_044073_1655_RED",
+      "ESP_043705_2225_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044073_1655_RED",
+      "ESP_044122_2335_RED",
+      "ESP_043720_1715_RED",
+      "ESP_044675_1450_RED",
+      "ESP_044142_1735_COLOR",
+      "ESP_044048_1740_COLOR"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044675_1450_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044675_1450_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.36080748,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044142_1735_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044142_1735_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35914814,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044794_2620_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044794_2620_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3572002,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044048_1740_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044048_1740_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35571793,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044761_1725_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044761_1725_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35429752,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044139_1800_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044139_1800_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3523189,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044122_2335_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044122_2335_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3511768,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043720_1715_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043720_1715_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3510877,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044073_1655_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044073_1655_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35103366,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043705_2225_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043705_2225_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.35098547,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q018",
+    "query": "isolated hill or mound on Mars",
+    "returned_count": 10,
+    "judged_relevant_count": 3,
+    "relevant_at_3": 1,
+    "precision_at_3": 0.3333,
+    "relevant_at_5": 2,
+    "precision_at_5": 0.4,
+    "relevant_at_10": 3,
+    "precision_at_10": 0.3,
+    "returned_product_ids": [
+      "ESP_044329_1955_RED",
+      "ESP_044177_1780_RED",
+      "ESP_044826_1690_RED",
+      "ESP_044108_1755_RED",
+      "ESP_044186_1890_RED",
+      "ESP_043740_2335_RED",
+      "ESP_044103_1730_RED",
+      "ESP_043764_1875_RED",
+      "ESP_043849_1725_RED",
+      "ESP_044179_1650_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044186_1890_RED",
+      "ESP_044826_1690_RED",
+      "ESP_044179_1650_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044329_1955_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044329_1955_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34210637,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044177_1780_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044177_1780_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33865806,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044826_1690_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044826_1690_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3383718,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044108_1755_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044108_1755_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33819225,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044186_1890_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044186_1890_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33746934,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043740_2335_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043740_2335_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33726507,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044103_1730_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044103_1730_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33667657,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043764_1875_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043764_1875_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33655638,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043849_1725_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043849_1725_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33609676,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044179_1650_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044179_1650_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33594388,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q019",
+    "query": "crater wall with visible erosion",
+    "returned_count": 10,
+    "judged_relevant_count": 2,
+    "relevant_at_3": 1,
+    "precision_at_3": 0.3333,
+    "relevant_at_5": 1,
+    "precision_at_5": 0.2,
+    "relevant_at_10": 2,
+    "precision_at_10": 0.2,
+    "returned_product_ids": [
+      "ESP_044211_1410_RED",
+      "ESP_043587_1535_RED",
+      "ESP_044843_1445_RED",
+      "ESP_043632_1675_RED",
+      "ESP_044177_1780_RED",
+      "ESP_043763_1320_RED",
+      "ESP_044044_2160_COLOR",
+      "ESP_044908_1550_COLOR",
+      "ESP_043937_1525_COLOR",
+      "ESP_043615_1425_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044843_1445_RED",
+      "ESP_043615_1425_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044211_1410_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044211_1410_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32470983,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043587_1535_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043587_1535_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32255912,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044843_1445_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044843_1445_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3216174,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043632_1675_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043632_1675_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32004607,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044177_1780_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044177_1780_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31776333,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043763_1320_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043763_1320_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31574234,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044044_2160_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044044_2160_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31561095,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044908_1550_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044908_1550_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31518734,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043937_1525_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043937_1525_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3150467,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043615_1425_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043615_1425_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.31486514,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q020",
+    "query": "fan-shaped deposit on Mars",
+    "returned_count": 10,
+    "judged_relevant_count": 2,
+    "relevant_at_3": 0,
+    "precision_at_3": 0.0,
+    "relevant_at_5": 0,
+    "precision_at_5": 0.0,
+    "relevant_at_10": 2,
+    "precision_at_10": 0.2,
+    "returned_product_ids": [
+      "ESP_044327_2155_RED",
+      "ESP_044177_1780_RED",
+      "ESP_044310_2150_RED",
+      "ESP_044103_1730_RED",
+      "ESP_044108_1755_RED",
+      "ESP_044007_2150_RED",
+      "ESP_043738_2570_RED",
+      "ESP_043636_2535_RED",
+      "ESP_044299_1525_RED",
+      "ESP_044781_1675_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_043738_2570_RED",
+      "ESP_043636_2535_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044327_2155_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044327_2155_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34304363,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044177_1780_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044177_1780_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33861157,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044310_2150_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044310_2150_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32922792,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044103_1730_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044103_1730_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32881773,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044108_1755_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044108_1755_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3279954,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044007_2150_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044007_2150_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32785398,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043738_2570_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043738_2570_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32728148,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043636_2535_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043636_2535_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32727826,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044299_1525_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044299_1525_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32720396,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044781_1675_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044781_1675_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32690638,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q021",
+    "query": "fractured surface terrain",
+    "returned_count": 10,
+    "judged_relevant_count": 4,
+    "relevant_at_3": 2,
+    "precision_at_3": 0.6667,
+    "relevant_at_5": 3,
+    "precision_at_5": 0.6,
+    "relevant_at_10": 4,
+    "precision_at_10": 0.4,
+    "returned_product_ids": [
+      "ESP_044503_1610_COLOR",
+      "ESP_044342_1500_COLOR",
+      "ESP_044731_1860_RED",
+      "ESP_044915_2205_RED",
+      "ESP_044003_1485_COLOR",
+      "ESP_043708_1810_RED",
+      "ESP_043587_1535_COLOR",
+      "ESP_044748_1670_COLOR",
+      "ESP_044326_2045_COLOR",
+      "ESP_044314_1815_COLOR"
+    ],
+    "relevant_product_ids": [
+      "ESP_044342_1500_COLOR",
+      "ESP_044003_1485_COLOR",
+      "ESP_044503_1610_COLOR",
+      "ESP_044326_2045_COLOR"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044503_1610_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044503_1610_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3014804,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044342_1500_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044342_1500_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3013182,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044731_1860_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044731_1860_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29996556,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044915_2205_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044915_2205_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29870552,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044003_1485_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044003_1485_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29856932,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043708_1810_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043708_1810_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29835308,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043587_1535_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043587_1535_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29827374,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044748_1670_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044748_1670_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2979202,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044326_2045_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044326_2045_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29767117,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044314_1815_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044314_1815_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.297086,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q022",
+    "query": "steep cliff or scarp on Mars",
+    "returned_count": 10,
+    "judged_relevant_count": 7,
+    "relevant_at_3": 2,
+    "precision_at_3": 0.6667,
+    "relevant_at_5": 4,
+    "precision_at_5": 0.8,
+    "relevant_at_10": 7,
+    "precision_at_10": 0.7,
+    "returned_product_ids": [
+      "ESP_043836_1720_RED",
+      "ESP_044794_2620_COLOR",
+      "ESP_044776_2035_RED",
+      "ESP_044167_1725_COLOR",
+      "ESP_044675_1450_RED",
+      "ESP_044355_1915_RED",
+      "ESP_043577_1915_RED",
+      "ESP_044734_1755_COLOR",
+      "ESP_044706_2670_RED",
+      "ESP_044227_2105_COLOR"
+    ],
+    "relevant_product_ids": [
+      "ESP_043577_1915_RED",
+      "ESP_044675_1450_RED",
+      "ESP_043836_1720_RED",
+      "ESP_044355_1915_RED",
+      "ESP_044167_1725_COLOR",
+      "ESP_044776_2035_RED",
+      "ESP_044734_1755_COLOR"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_043836_1720_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043836_1720_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32767096,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044794_2620_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044794_2620_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3263654,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044776_2035_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044776_2035_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32345748,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044167_1725_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044167_1725_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32248163,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044675_1450_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044675_1450_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32235017,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044355_1915_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044355_1915_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32105353,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043577_1915_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043577_1915_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32096392,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044734_1755_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044734_1755_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32073376,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044706_2670_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044706_2670_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32032287,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044227_2105_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044227_2105_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.32006913,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q023",
+    "query": "terrain with many parallel lines",
+    "returned_count": 10,
+    "judged_relevant_count": 4,
+    "relevant_at_3": 2,
+    "precision_at_3": 0.6667,
+    "relevant_at_5": 3,
+    "precision_at_5": 0.6,
+    "relevant_at_10": 4,
+    "precision_at_10": 0.4,
+    "returned_product_ids": [
+      "ESP_044342_1500_COLOR",
+      "ESP_044722_2030_COLOR",
+      "ESP_044242_1520_COLOR",
+      "ESP_044728_1820_COLOR",
+      "ESP_044794_2620_COLOR",
+      "ESP_043717_1505_RED",
+      "ESP_043611_1605_RED",
+      "ESP_043697_1475_COLOR",
+      "ESP_044826_1690_COLOR",
+      "ESP_043918_1770_RED"
+    ],
+    "relevant_product_ids": [
+      "ESP_044722_2030_COLOR",
+      "ESP_044794_2620_COLOR",
+      "ESP_044342_1500_COLOR",
+      "ESP_044826_1690_COLOR"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044342_1500_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044342_1500_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3036918,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044722_2030_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044722_2030_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30358177,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044242_1520_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044242_1520_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3034846,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044728_1820_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044728_1820_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30325526,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044794_2620_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044794_2620_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30254555,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043717_1505_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043717_1505_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.30112138,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043611_1605_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043611_1605_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2998101,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043697_1475_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043697_1475_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29933518,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044826_1690_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044826_1690_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29895055,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043918_1770_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043918_1770_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.29888308,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q024",
+    "query": "dark spots on bright terrain",
+    "returned_count": 10,
+    "judged_relevant_count": 7,
+    "relevant_at_3": 2,
+    "precision_at_3": 0.6667,
+    "relevant_at_5": 4,
+    "precision_at_5": 0.8,
+    "relevant_at_10": 7,
+    "precision_at_10": 0.7,
+    "returned_product_ids": [
+      "ESP_044139_1800_COLOR",
+      "ESP_043696_1655_COLOR",
+      "ESP_044761_1725_COLOR",
+      "ESP_043979_2535_COLOR",
+      "ESP_044126_1465_RED",
+      "ESP_044722_2030_RED",
+      "ESP_043932_2240_RED",
+      "ESP_043885_1665_RED",
+      "ESP_043846_1790_RED",
+      "ESP_044814_1735_COLOR"
+    ],
+    "relevant_product_ids": [
+      "ESP_044139_1800_COLOR",
+      "ESP_043846_1790_RED",
+      "ESP_044814_1735_COLOR",
+      "ESP_043932_2240_RED",
+      "ESP_043979_2535_COLOR",
+      "ESP_043696_1655_COLOR",
+      "ESP_044126_1465_RED"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_044139_1800_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044139_1800_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2894586,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043696_1655_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043696_1655_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.2892592,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044761_1725_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044761_1725_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28917927,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043979_2535_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043979_2535_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28857806,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044126_1465_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044126_1465_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28842226,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044722_2030_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044722_2030_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28812072,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043932_2240_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043932_2240_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28775546,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043885_1665_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043885_1665_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28769326,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043846_1790_RED",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043846_1790_RED/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28745306,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044814_1735_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044814_1735_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.28728825,
+        "source": "SEMANTIC"
+      }
+    ]
+  },
+  {
+    "query_id": "q025",
+    "query": "unusual color variation on Mars surface",
+    "returned_count": 10,
+    "judged_relevant_count": 7,
+    "relevant_at_3": 1,
+    "precision_at_3": 0.3333,
+    "relevant_at_5": 3,
+    "precision_at_5": 0.6,
+    "relevant_at_10": 7,
+    "precision_at_10": 0.7,
+    "returned_product_ids": [
+      "ESP_043963_1550_COLOR",
+      "ESP_044741_1550_COLOR",
+      "ESP_043677_2300_COLOR",
+      "ESP_044710_2410_COLOR",
+      "ESP_044227_2105_COLOR",
+      "ESP_044505_1470_COLOR",
+      "ESP_044122_2335_COLOR",
+      "ESP_044090_2360_COLOR",
+      "ESP_044794_2620_COLOR",
+      "ESP_043663_2215_COLOR"
+    ],
+    "relevant_product_ids": [
+      "ESP_044090_2360_COLOR",
+      "ESP_043663_2215_COLOR",
+      "ESP_043677_2300_COLOR",
+      "ESP_044505_1470_COLOR",
+      "ESP_044122_2335_COLOR",
+      "ESP_044710_2410_COLOR",
+      "ESP_044227_2105_COLOR"
+    ],
+    "raw_response": [
+      {
+        "productId": "ESP_043963_1550_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043963_1550_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34185842,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044741_1550_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044741_1550_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.34000513,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043677_2300_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043677_2300_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3379532,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044710_2410_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044710_2410_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33470637,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044227_2105_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044227_2105_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33389544,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044505_1470_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044505_1470_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3335628,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044122_2335_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044122_2335_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33293262,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044090_2360_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044090_2360_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.3325332,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_044794_2620_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_044794_2620_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33176795,
+        "source": "SEMANTIC"
+      },
+      {
+        "productId": "ESP_043663_2215_COLOR",
+        "bucket": "mars-images",
+        "objectKey": "MRO/HIRISE/RDR/ESP_043663_2215_COLOR/browse.jpg",
+        "kind": "BROWSE",
+        "mission": "MRO",
+        "instrument": "HIRISE",
+        "score": 0.33074632,
+        "source": "SEMANTIC"
+      }
+    ]
+  }
+]

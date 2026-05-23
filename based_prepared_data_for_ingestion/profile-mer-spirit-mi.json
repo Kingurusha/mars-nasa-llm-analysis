@@ -1,0 +1,14 @@
+﻿{
+  "profileKey": "mer-spirit-mi-mars",
+  "enabled": true,
+  "q": "*:*",
+  "fq": [
+    "ATLAS_INSTRUMENT_NAME:mi",
+    "INSTRUMENT_HOST_ID:mera/mer2/spirit",
+    "TARGET_NAME:mars"
+  ],
+  "rows": 25,
+  "fl": [],
+  "maxPagesPerRun": 5,
+  "maxProductsPerRun": 150
+}

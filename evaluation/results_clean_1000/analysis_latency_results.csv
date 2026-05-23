@@ -1,0 +1,2 @@
+operation,runs,success_count,failure_count,success_rate,mean_ms,median_ms,p95_ms,min_ms,max_ms,mean_answer_length_chars
+llm_image_analysis,10,10,0,1.0,12547.36,12219.8,19362.68,7512.11,19362.68,1779.3

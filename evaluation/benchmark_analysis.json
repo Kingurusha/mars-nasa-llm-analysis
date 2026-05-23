@@ -1,0 +1,52 @@
+[
+  {
+    "id": "a001",
+    "image_id": "ESP_044177_1780_RED",
+    "prompt": "Describe this image."
+  },
+  {
+    "id": "a002",
+    "image_id": "ESP_044414_2660_RED",
+    "prompt": "Describe the most visible surface features in this image."
+  },
+  {
+    "id": "a003",
+    "image_id": "ESP_044783_2585_RED",
+    "prompt": "Explain whether this image appears to show dunes, valleys, craters, or another type of terrain. Mention uncertainty if the visual evidence is ambiguous."
+  },
+  {
+    "id": "a004",
+    "image_id": "ESP_043963_1550_COLOR",
+    "prompt": "Analyze the visible layering or texture patterns in this image. Do not make unsupported scientific claims."
+  },
+  {
+    "id": "a005",
+    "image_id": "ESP_044675_1450_RED",
+    "prompt": "What visual evidence in this image could be useful for a non-expert user trying to understand the terrain?"
+  },
+  {
+    "id": "a006",
+    "image_id": "ESP_044876_1800_RED",
+    "prompt": "Give a short interpretation of the image based only on visible content and available metadata."
+  },
+  {
+    "id": "a007",
+    "image_id": "ESP_044165_2575_RED",
+    "prompt": "Does this image contain repeated geometric or polygonal surface patterns? Explain carefully."
+  },
+  {
+    "id": "a008",
+    "image_id": "ESP_044355_1915_RED",
+    "prompt": "Identify possible channels, ridges, slopes, or erosion-like structures visible in this image."
+  },
+  {
+    "id": "a009",
+    "image_id": "ESP_044826_1690_COLOR",
+    "prompt": "Compare bright and dark regions in this image and explain what visual differences are noticeable."
+  },
+  {
+    "id": "a010",
+    "image_id": "ESP_043979_2535_COLOR",
+    "prompt": "Provide a cautious analysis of this image for a student. Separate direct visual observations from possible interpretation."
+  }
+]

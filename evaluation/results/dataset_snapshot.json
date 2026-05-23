@@ -1,0 +1,62 @@
+{
+  "snapshot_name": "local_evaluation_snapshot",
+  "created_at_utc": "2026-05-22T10:36:17.055182+00:00",
+  "dataset_fixed_for_evaluation": true,
+  "postgres": {
+    "total_products": 1200,
+    "stored_browse_objects": 1162,
+    "products_with_stored_browse": 1162,
+    "missions": [
+      {
+        "mission": "MRO",
+        "count": 1000
+      },
+      {
+        "mission": "Mars Science Laboratory",
+        "count": 100
+      },
+      {
+        "mission": "Mars Exploration Rover",
+        "count": 100
+      }
+    ],
+    "instruments": [
+      {
+        "instrument": "HIRISE",
+        "count": 1000
+      },
+      {
+        "instrument": "MARDI",
+        "count": 100
+      },
+      {
+        "instrument": "MI",
+        "count": 100
+      }
+    ],
+    "targets": [
+      {
+        "target": "MARS",
+        "count": 1200
+      }
+    ]
+  },
+  "minio": {
+    "bucket": "mars-images",
+    "total_objects": 1162,
+    "total_size_bytes": 1516642809,
+    "total_size_mb": 1446.38
+  },
+  "qdrant": {
+    "collection": "atlas_images_v1",
+    "vectors_count": 1162,
+    "embedding_dimension": 512,
+    "status": "green"
+  },
+  "consistency_summary": {
+    "postgres_products_equal_stored_browse": false,
+    "postgres_products_equal_qdrant_vectors": false,
+    "stored_browse_equal_qdrant_vectors": true
+  },
+  "notes": "This snapshot was created after ingestion and before running retrieval, latency, similarity, and consistency benchmarks."
+}

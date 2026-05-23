@@ -1,0 +1,5 @@
+operation,runs,success_count,failure_count,success_rate,mean_ms,median_ms,p95_ms,min_ms,max_ms
+semantic_search_top10,100,100,0,1.0,35.22,32.97,47.34,29.26,72.56
+similar_images_top5,100,100,0,1.0,206.21,199.78,252.33,184.71,271.03
+metadata_search_top10,100,100,0,1.0,9.87,8.15,22.53,6.81,30.03
+image_details,100,100,0,1.0,5.73,5.27,7.56,4.51,27.08

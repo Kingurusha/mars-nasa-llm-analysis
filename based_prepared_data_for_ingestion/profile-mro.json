@@ -1,0 +1,15 @@
+﻿{
+  "profileKey": "mro-hirise-rdr-mars",
+  "enabled": false,
+  "q": "*:*",
+  "fq": [
+    "ATLAS_INSTRUMENT_NAME:hirise",
+    "ATLAS_PRODUCT_TYPE:RDR",
+    "INSTRUMENT_HOST_ID:mro",
+    "TARGET_NAME:mars"
+  ],
+  "rows": 20,
+  "fl": [],
+  "maxPagesPerRun": 2,
+  "maxProductsPerRun": 100
+}

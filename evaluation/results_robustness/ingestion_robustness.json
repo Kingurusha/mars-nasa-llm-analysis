@@ -1,0 +1,27 @@
+{
+  "test_name": "unstable_collections_ingestion_robustness",
+  "attempted_new_products": 200,
+  "before": {
+    "postgres_products": 1000,
+    "stored_browse_objects": 1000,
+    "minio_objects": 1000,
+    "qdrant_vectors": 1000
+  },
+  "after": {
+    "postgres_products": 1200,
+    "stored_browse_objects": 1162,
+    "minio_objects": 1162,
+    "qdrant_vectors": 1162
+  },
+  "derived": {
+    "new_postgres_products": 200,
+    "fully_stored_and_indexed_products": 162,
+    "skipped_or_deferred_products": 38,
+    "stored_indexed_rate": 0.81,
+    "skipped_or_deferred_rate": 0.19,
+    "orphan_minio_objects": 0,
+    "orphan_qdrant_vectors": 0,
+    "duplicate_qdrant_product_ids": 0
+  },
+  "interpretation": "Products that could not be fully processed were intentionally kept as skipped metadata records. Successfully processed products were consistently stored in PostgreSQL, MinIO, and Qdrant. No orphan objects or vectors were created."
+}

@@ -1,93 +1,287 @@
-# mars-nasa-llm-analysis
+# Mars NASA LLM Analysis
 
+This repository contains the full local setup for the planetary image catalog application.
 
+The project is split into several services:
 
-## Getting started
+| Directory | Purpose |
+|---|---|
+| `frontend-web` | Web interface. |
+| `backend-web` | Main backend for users, authentication, collections, and saved analysis records. |
+| `data-service` | Catalog backend for ingestion, image metadata, object storage, vector indexing, search, and similarity. |
+| `embedding-service` | Embedding API used by the Data Service. |
+| `analysis-service` | LLM-based image analysis API. |
+| `evaluation` | Benchmark scripts used during evaluation. |
+| `implementation-tests` | Black-box system tests. |
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+Each service has its own `README.md` with more details. This root README focuses only on starting the system and preparing the initial catalog.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+---
 
-## Add your files
+## Requirements
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+For the normal Docker Compose setup you need:
 
+- Docker
+- Docker Compose
+- PowerShell or another terminal with `curl`
+- an OpenAI API key if you want to use image analysis
+
+The first build can take some time because Docker has to build all services and the embedding service has to prepare its Python dependencies and model files.
+
+---
+
+## 1. Configure environment variables
+
+Create a `.env` file in the project root, next to `docker-compose.yml`.
+
+The Docker Compose file expects these variables:
+
+```env
+POSTGRES_DB=<database-name>
+POSTGRES_USER=<database-user>
+POSTGRES_PASSWORD=<database-password>
+
+MINIO_ROOT_USER=<minio-user>
+MINIO_ROOT_PASSWORD=<minio-password>
+MINIO_BUCKET=<bucket-name>
+
+JWT_SECRET=<jwt-secret>
+JWT_EXPIRATION_MINUTES=<expiration-in-minutes>
+
+OPENAI_API_KEY=<openai-api-key>
 ```
-cd existing_repo
-git remote add origin https://gitlab.fel.cvut.cz/kovylole/mars-nasa-llm-analysis.git
-git branch -M main
-git push -uf origin main
+
+Do not commit real secrets to the repository.
+
+`OPENAI_API_KEY` is needed by `analysis-service`. The rest of the catalog can still be inspected without using LLM analysis, but requests to the analysis API require a valid key.
+
+---
+
+## 2. Check Docker volumes
+
+The current `docker-compose.yml` uses local Windows paths for persistent data:
+
+```text
+D:/mars-docker-data/postgres
+D:/mars-docker-data/qdrant
+D:/mars-docker-data/minio
 ```
 
-## Integrate with your tools
+On Windows, create this directory before starting the project if it does not exist.
 
-- [ ] [Set up project integrations](https://gitlab.fel.cvut.cz/kovylole/mars-nasa-llm-analysis/-/settings/integrations)
+```powershell
+mkdir D:\mars-docker-data
+```
 
-## Collaborate with your team
+If you run the project on another machine or OS, update the volume paths in `docker-compose.yml` before starting the stack.
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+---
 
-## Test and Deploy
+## 3. Start the application
 
-Use the built-in continuous integration in GitLab.
+From the project root:
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+```powershell
+docker compose up --build
+```
 
-***
+If you use the older Docker Compose command:
 
-# Editing this README
+```powershell
+docker-compose up --build
+```
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+After startup, the main local URLs are:
 
-## Suggestions for a good README
+| Component | URL |
+|---|---|
+| Frontend | `http://localhost:3000` |
+| Backend Web API | `http://localhost:8081` |
+| Data Service API | `http://localhost:8083` |
+| Analysis Service API | `http://localhost:8082` |
+| Embedding Service API | `http://localhost:8000` |
+| Qdrant | `http://localhost:6333` |
+| MinIO API | `http://localhost:9000` |
+| MinIO Console | `http://localhost:9001` |
+| PostgreSQL | `localhost:5432` |
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+The ports are bound to `127.0.0.1` in `docker-compose.yml`, so they are intended for local development.
 
-## Name
-Choose a self-explaining name for your project.
+---
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+## 4. Prepare the initial catalog
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+Before semantic search and similarity search can return results, the catalog has to be populated with image records, downloaded image objects, and vector embeddings.
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+Prepared files are stored in:
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+```text
+based_prepared_data_for_ingestion/
+```
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+The directory contains:
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+| File | Purpose |
+|---|---|
+| `qdrant-atlas-images-v1.json` | Qdrant collection configuration. |
+| `profile-mer-spirit-mi.json` | Ingestion profile for `mer-spirit-mi-mars`. |
+| `profile-mro.json` | Ingestion profile for `mro-hirise-rdr-mars`. |
+| `profile-msl-mardi.json` | Ingestion profile for `msl-mardi-mars`. |
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+The examples below assume that Docker Compose is already running and that these services are available locally:
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+```text
+http://localhost:8083
+http://localhost:6333
+```
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+### 4.1. Create the Qdrant collection
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+The vector collection must exist before ingestion writes image embeddings.
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+From the project root:
 
-## License
-For open source projects, say how it is licensed.
+```powershell
+curl.exe -i -X PUT "http://localhost:6333/collections/atlas_images_v1" `
+  -H "Content-Type: application/json" `
+  --data-binary "@based_prepared_data_for_ingestion/qdrant-atlas-images-v1.json"
+```
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+Check existing Qdrant collections:
+
+```powershell
+curl.exe "http://localhost:6333/collections"
+```
+
+The collection is created manually on purpose. If the embedding model or vector size changes later, the Qdrant collection configuration should be updated explicitly instead of silently reusing an incompatible collection.
+
+### 4.2. Upload ingestion profiles
+
+Upload the prepared profiles to the Data Service.
+
+MER Spirit MI Mars:
+
+```powershell
+curl.exe -i -X POST "http://localhost:8083/api/ingestion/profiles" `
+  -H "Content-Type: application/json" `
+  --data-binary "@based_prepared_data_for_ingestion/profile-mer-spirit-mi.json"
+```
+
+MRO HiRISE RDR Mars:
+
+```powershell
+curl.exe -i -X POST "http://localhost:8083/api/ingestion/profiles" `
+  -H "Content-Type: application/json" `
+  --data-binary "@based_prepared_data_for_ingestion/profile-mro.json"
+```
+
+MSL MARDI Mars:
+
+```powershell
+curl.exe -i -X POST "http://localhost:8083/api/ingestion/profiles" `
+  -H "Content-Type: application/json" `
+  --data-binary "@based_prepared_data_for_ingestion/profile-msl-mardi.json"
+```
+
+Check uploaded profiles:
+
+```powershell
+curl.exe -i "http://localhost:8083/api/ingestion/profiles"
+```
+
+### 4.3. Resume ingestion state if needed
+
+If an earlier ingestion run was interrupted, restore the saved state before starting a new run:
+
+```powershell
+curl.exe -i -X POST "http://localhost:8083/api/ingestion/resume"
+```
+
+For a clean database, this step can be skipped.
+
+### 4.4. Start ingestion and indexing
+
+Start ingestion for one profile at a time.
+
+MER Spirit MI Mars:
+
+```powershell
+curl.exe -i -X POST "http://localhost:8083/api/ingestion/profiles/mer-spirit-mi-mars/run"
+```
+
+MRO HiRISE RDR Mars:
+
+```powershell
+curl.exe -i -X POST "http://localhost:8083/api/ingestion/profiles/mro-hirise-rdr-mars/run"
+```
+
+MSL MARDI Mars:
+
+```powershell
+curl.exe -i -X POST "http://localhost:8083/api/ingestion/profiles/msl-mardi-mars/run"
+```
+
+During ingestion, the Data Service stores metadata in PostgreSQL, stores image objects in MinIO, generates embeddings through the Embedding Service, and writes vector points into the Qdrant collection `atlas_images_v1`.
+
+### 4.5. Check ingestion status
+
+```powershell
+curl.exe -i "http://localhost:8083/api/ingestion/profiles/run-status"
+```
+
+When ingestion is complete, semantic search and similarity search can be used from the web interface.
+
+---
+
+## 5. Use the web interface
+
+Open:
+
+```text
+http://localhost:3000
+```
+
+After the catalog has data, the web interface can be used for search, image details, collections, similarity search, and image analysis.
+
+---
+
+## 6. Stop or rebuild
+
+Stop containers:
+
+```powershell
+docker compose down
+```
+
+Rebuild after code or dependency changes:
+
+```powershell
+docker compose up --build
+```
+
+Remove containers and local Docker networks without deleting the persistent host data:
+
+```powershell
+docker compose down
+```
+
+Persistent PostgreSQL, Qdrant, and MinIO data is stored in the host volume paths configured in `docker-compose.yml`.
+
+---
+
+## 7. Service documentation
+
+More detailed documentation is stored inside the service directories:
+
+```text
+data-service/README.md
+embedding-service/README.md
+analysis-service/README.md
+backend-web/README.md
+frontend-web/README.md
+evaluation/README.md
+implementation-tests/README.md
+```
+
+Start with this root README for local setup. Use the service README files when changing or debugging a specific part of the system.

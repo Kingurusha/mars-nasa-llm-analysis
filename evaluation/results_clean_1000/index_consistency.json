@@ -1,0 +1,66 @@
+{
+  "created_at_utc": "2026-05-22T10:21:48.885096+00:00",
+  "dataset": {
+    "postgres_products": 1000,
+    "postgres_product_ids": 1000,
+    "stored_browse_records": 1000,
+    "qdrant_points": 1000,
+    "qdrant_unique_product_ids": 1000,
+    "expected_vector_dimension": 512,
+    "qdrant_collection": "atlas_images_v1",
+    "minio_bucket": "mars-images"
+  },
+  "checks": [
+    {
+      "check": "postgres_products_have_stored_browse",
+      "total": 1000,
+      "passed": 1000,
+      "failed": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "check": "postgres_stored_browse_exists_in_minio",
+      "total": 1000,
+      "passed": 1000,
+      "failed": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "check": "postgres_products_have_qdrant_vector",
+      "total": 1000,
+      "passed": 1000,
+      "failed": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "check": "qdrant_vectors_have_postgres_product",
+      "total": 1000,
+      "passed": 1000,
+      "failed": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "check": "qdrant_vector_dimension",
+      "total": 1000,
+      "passed": 1000,
+      "failed": 0,
+      "pass_rate": 1.0
+    },
+    {
+      "check": "qdrant_duplicate_product_ids",
+      "total": 1000,
+      "passed": 1000,
+      "failed": 0,
+      "pass_rate": 1.0
+    }
+  ],
+  "details": {
+    "products_without_stored_browse": [],
+    "missing_minio_objects": [],
+    "postgres_missing_qdrant": [],
+    "qdrant_orphan_product_ids": [],
+    "invalid_payload_points": [],
+    "invalid_vector_dimension_points": [],
+    "duplicate_qdrant_product_ids": []
+  }
+}

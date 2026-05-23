@@ -1,0 +1,152 @@
+[
+  {
+    "id": "s001",
+    "anchor_product_id": "ESP_044177_1780_RED",
+    "category": "large_crater"
+  },
+  {
+    "id": "s002",
+    "anchor_product_id": "ESP_044414_2660_RED",
+    "category": "dunes"
+  },
+  {
+    "id": "s003",
+    "anchor_product_id": "ESP_044783_2585_RED",
+    "category": "valley_or_dunes"
+  },
+  {
+    "id": "s004",
+    "anchor_product_id": "ESP_043963_1550_COLOR",
+    "category": "layered_terrain"
+  },
+  {
+    "id": "s005",
+    "anchor_product_id": "ESP_044675_1450_RED",
+    "category": "streaks_or_plain"
+  },
+  {
+    "id": "s006",
+    "anchor_product_id": "ESP_044165_2575_RED",
+    "category": "polygonal_patterns"
+  },
+  {
+    "id": "s007",
+    "anchor_product_id": "ESP_044355_1915_RED",
+    "category": "channels_or_scarp"
+  },
+  {
+    "id": "s008",
+    "anchor_product_id": "ESP_044826_1690_COLOR",
+    "category": "color_variation"
+  },
+  {
+    "id": "s009",
+    "anchor_product_id": "ESP_043979_2535_COLOR",
+    "category": "chaotic_or_dark_terrain"
+  },
+  {
+    "id": "s010",
+    "anchor_product_id": "ESP_044876_1800_RED",
+    "category": "crater_deposits"
+  },
+  {
+    "id": "s011",
+    "anchor_product_id": "ESP_044115_2270_COLOR",
+    "category": "linear_features"
+  },
+  {
+    "id": "s012",
+    "anchor_product_id": "ESP_044342_1500_COLOR",
+    "category": "fractured_or_parallel_lines"
+  },
+  {
+    "id": "s013",
+    "anchor_product_id": "ESP_044503_1610_COLOR",
+    "category": "fractured_surface"
+  },
+  {
+    "id": "s014",
+    "anchor_product_id": "ESP_043738_2570_RED",
+    "category": "fan_shaped_deposit"
+  },
+  {
+    "id": "s015",
+    "anchor_product_id": "ESP_043615_1425_RED",
+    "category": "eroded_crater_wall"
+  },
+  {
+    "id": "s016",
+    "anchor_product_id": "ESP_044139_1800_COLOR",
+    "category": "dark_spots"
+  },
+  {
+    "id": "s017",
+    "anchor_product_id": "ESP_044710_2410_COLOR",
+    "category": "unusual_color_variation"
+  },
+  {
+    "id": "s018",
+    "anchor_product_id": "ESP_044776_2035_RED",
+    "category": "steep_scarp"
+  },
+  {
+    "id": "s019",
+    "anchor_product_id": "ESP_044186_1890_RED",
+    "category": "isolated_mound_or_crater"
+  },
+  {
+    "id": "s020",
+    "anchor_product_id": "ESP_044734_2315_COLOR",
+    "category": "circular_structure"
+  },
+  {
+    "id": "s021",
+    "anchor_product_id": "ESP_044228_1440_RED",
+    "category": "dunes_or_valley"
+  },
+  {
+    "id": "s022",
+    "anchor_product_id": "ESP_044794_2620_COLOR",
+    "category": "dunes_or_colored_terrain"
+  },
+  {
+    "id": "s023",
+    "anchor_product_id": "ESP_044741_1550_COLOR",
+    "category": "bright_layered_terrain"
+  },
+  {
+    "id": "s024",
+    "anchor_product_id": "ESP_044882_2650_RED",
+    "category": "dark_slope_streaks"
+  },
+  {
+    "id": "s025",
+    "anchor_product_id": "ESP_044872_2655_COLOR",
+    "category": "polygonal_surface"
+  },
+  {
+    "id": "s026",
+    "anchor_product_id": "ESP_043677_2300_COLOR",
+    "category": "sedimentary_or_color_variation"
+  },
+  {
+    "id": "s027",
+    "anchor_product_id": "ESP_044734_1755_COLOR",
+    "category": "layered_or_scarp"
+  },
+  {
+    "id": "s028",
+    "anchor_product_id": "ESP_043836_1720_RED",
+    "category": "steep_cliff"
+  },
+  {
+    "id": "s029",
+    "anchor_product_id": "ESP_044722_2030_COLOR",
+    "category": "rough_or_parallel_texture"
+  },
+  {
+    "id": "s030",
+    "anchor_product_id": "ESP_044908_1550_COLOR",
+    "category": "bright_crater_deposit"
+  }
+]
