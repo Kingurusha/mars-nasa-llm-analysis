@@ -5,35 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2f1a4e57-4687-43aa-b424-9880f055dacc" name="Changes" comment="small fixes and add dockers files for each service">
-      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/checkstyle-idea.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/git_toolbox_prj.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/google-java-format.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/jpa.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/mars-nasa-llm-analysis.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/analysis-service/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/analysis-service/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data-service.zip" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/data-service/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/data-service/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/data-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/diagrams/CanvaPresentation.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/diagrams/L1_C4.drawio" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/diagrams/L1_C4.drawio.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/diagrams/L2_C4.drawio" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/diagrams/L2_C4.drawio.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/diagrams/MarsDataExplorer.pdf" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/diagrams/MarsDataExplorer.pptx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend-web/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/hs_err_pid39148.log" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -123,7 +96,7 @@
     &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
     &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
     &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
     &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\olegk\\AppData\\Roaming\\JetBrains\\IntelliJIdea2025.2\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
@@ -305,7 +278,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-f2b7a9f6281b-6e1f45a539f7-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.29346.142" />
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.27397.103" />
       </set>
     </attachedChunks>
   </component>
@@ -355,7 +329,14 @@
       <workItem from="1779284948842" duration="778000" />
       <workItem from="1779290469182" duration="7680000" />
       <workItem from="1779358966648" duration="8922000" />
-      <workItem from="1779428241115" duration="21385000" />
+      <workItem from="1779428241115" duration="22192000" />
+      <workItem from="1780235952401" duration="714000" />
+      <workItem from="1780241528084" duration="1226000" />
+      <workItem from="1780382594187" duration="598000" />
+      <workItem from="1782838389492" duration="706000" />
+      <workItem from="1783442109570" duration="1792000" />
+      <workItem from="1783538284238" duration="597000" />
+      <workItem from="1783595795874" duration="1256000" />
     </task>
     <task id="LOCAL-00001" summary="Initial project structure: web/data/analysis services">
       <option name="closed" value="true" />
